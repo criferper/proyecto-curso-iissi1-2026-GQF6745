@@ -496,7 +496,7 @@ classDiagram
     class oscar["oscar : cliente"]{
         nombre = Oscar
         apellidos = Casas Pérez
-        email = mario.casas@gmail.com
+        email = oscar.casas@gmail.com
         deuda = 0.00
     }
     class dispositivo1["dispositivo1 : dispositivo"]{
@@ -508,7 +508,7 @@ classDiagram
         fechaPrevistaFin = 2026-12-01
         precioAplicado = 120.00
         fechaFin = NULL
-        feechaPago = 2026-11-01
+        fechaPago = 2026-11-01
         estado = activo
     }
     oscar --> alquiler1 : realiza
@@ -533,7 +533,7 @@ classDiagram
         precioAplicado = 120.00
         fechaFin = NULL
         fechaPago = 2026-11-01
-        estado = activo
+        estado = alquilado
     }
     class alquiler2["alquiler2 : alquiler"]{
         fechaInicio = 2026-11-15
@@ -565,7 +565,7 @@ classDiagram
         condicion = Excelente
         estado = disponible
     }
-    class alquiler3["alquiler3 = alquiler"]{
+    class alquiler3["alquiler3 : alquiler"]{
         precioAplicado = 45.00
         estado = rechazado
     }

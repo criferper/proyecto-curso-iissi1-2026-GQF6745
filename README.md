@@ -21,7 +21,7 @@ Con este proyecto ofrecemos una solución que proporcione accesibilidad, flexibi
 
 ## 2. Glosario de términos
 
-- Ciclo de reutilización: periodo en el cual un dispositivo vuelve a ser utilizado, alargando su vida útil.
+- Ciclo de reutilización: número de veces que un dispositivo ha sido alquilado y reutilizado, alargando su vida útil.
 - Consumo responsable: forma de consumir la cual busca reducir el impacto ambiental siempre satisfaciendo nuestras necesidades pero evitando acciones innecesarias.
 - Economía circular: modelo económico el cual apuesta por la reutilización, reparación y reacondicionamiento de los dispositivos para poder alargar su vida útil.
 - Vida útil: periodo en el cual un dispositivo puede seguir utilizándose.
@@ -88,7 +88,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que el cliente pueda **consultar** los dispositivos disponibles para el alquiler.
 - Se debe comprobar que el sistema muestre un **listado** con los dispositivos disponibles.
 - Se debe comprobar que el cliente pueda **filtrar** los dispositivos por categoría y marca.
-- Se debe comprobar que los dispositivos alquilados, en mantenimiento o dados de baja no aparaezcan en el **listado** de dispositivos disponibles.
+- Se debe comprobar que los dispositivos alquilados, en mantenimiento o dados de baja no aparezcan en el **listado** de dispositivos disponibles.
 - Se debe comprobar que al realizar el **limpiado** de los filtros aplicados, vuelvan a mostrarse todos los recursos tecnológicos disponibles.
 - Se debe comprobar que, si ningún dispositivos cumple los filtros seleccionados el sistema muestre un **listado** vacío e informe de que no existen resultados.
 
@@ -127,12 +127,12 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Como** administrador de la plataforma
 
-**quiero** saber el listado de alquileres de un cliente concreto,
+**quiero** saber el alquiler activo de un cliente concreto,
 
 **para** poder informarle lo antes posible sobre el estado de los equipos actuales o resolverle cualquier duda sobre sus alquileres en curso. 
 
 **Prueba de aceptación**
-- Se debe comprobar que el administrador pueda realzar la **consulta** de un alquiler activo de un cliente registrado.
+- Se debe comprobar que el administrador pueda realizar la **consulta** de un alquiler activo de un cliente registrado.
 - Se debe comprobar que en la **consulta** se muestre el dispositivo alquilado y la información necesaria para el realizar el seguimiento del alquiler.
 - Se debe comprobar que el alquiler mostrado en la **consulta** corresponde al cliente seleccionado.
 - Se debe comprobar que, si se intenta realizar la **consulta** de un cliente no registrado, el sistema informa de que el cliente no existe.
@@ -151,7 +151,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que el sistema muestre un **listado** de las incidencias abiertas y el dispositivo al que corresponde cada uno.
 - Se debe comprobar que el técnico pueda **filtrar** el listado para consultar las incidencias abiertas de un dispositivo concreto.
 - Se debe comprobar que, si se intenta realizar la **consulta** de un dispositivo que no existe, el sistema informe de que no se encuentra registrado.
-- Se debe comprobar que, si no existen incidencias abiertas, el sistema muestre un **listado** vacío en forme de dicha situación.
+- Se debe comprobar que, si no existen incidencias abiertas, el sistema muestre un **listado** vacío e informe de dicha situación.
 - Se debe comprobar que, al realizar el **limpiado** de los filtros utilizados, vuelvan a mostrarse todas las incidencias abiertas.
 
 ### R.F.06. Alquileres próximos a vencer
@@ -162,7 +162,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **para** ponerme en contacto con los clientes y gestionar la renovación o recogida de los dispositivos antes de que finalice el contrato
 
-**Pruebas de acepatción**
+**Pruebas de aceptción**
 - Se debe comprobar que el administrador pueda realizar la **consulta** de los alquileres cuya fecha prevista de finalización se encuentre próxima.
 - Se debe comprobar que el sistema muestre un **listado** de los alquileres próximos a vencer junto con el cliente y dispositivos correspondientes.
 - Se debe comprobar que el administrador pueda **filtrar** el listado mediante un intervalo de fechas.
@@ -183,7 +183,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que el sistema muestre un **listado** de dispositivos ordenados de mayor a menor según su número de alquileres.
 - Se debe comprobar que el técnico pueda **filtrar** el listado por categoría de dispositivo.
 - Se debe comprobar que, si ningún dispositivo cumple los criterios seleccionados, el sistema muestre un **listado** vacío e informe de que no existen resultados.
-- Se debe comprobar que, al realizar el **limpiado** de los filtros aplicados, vuelva a mostrar se el listado completo.
+- Se debe comprobar que, al realizar el **limpiado** de los filtros aplicados, vuelva a mostrarse el listado completo.
 
 ### R.F.08. Gestionar dispositivos
 
@@ -197,7 +197,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que el administrador pueda realizar el **alta** de un nuevo dispositivo introduciendo sus datos obligatorios.
 - Se debe comprobar que el administrador pueda realizar la **consulta** de un dispositivo registrado.
 - Se debe comprobar que el sistema permita obtener un **listado** de los dispositivos registrados.
-- Se debe comprobar que el administrador pueda realizar a **modificación** de los datos permitidos de un dispositivo.
+- Se debe comprobar que el administrador pueda realizar la **modificación** de los datos permitidos de un dispositivo.
 - Se debe comprobar que el administrador pueda realizar la **baja** de un dispositivo cuando corresponda, y que una vez dado de baja deje de aparecer en el listado de dispositivos disponibles para alquiler.
 - Si se utilizan criterios de búsqueda se debe comprobar que el **limpiado** de los filtros permita volver a visualizar todos los recursos tecnológicos.
 
@@ -217,7 +217,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que no pueda realizarse el **registro** de un alquiler para un dispositivo que no se encuentra disponible.
 - Se debe comprobar que no pueda realizarse el **registro** de un nuevo alquiler para un cliente que ya tenga un alquiler activo.
 - Si existen filtros de búsqueda, se debe comprobar que su **limpiado** permita volver a visualizar todos los alquileres.
-- Se debe comprobar que no pueda realizarse el registro de un nuevo alquiler cuando el cliente ya haya realizados tres alquileres en un mismo año natural, aplicando la R.N.05.
+- Se debe comprobar que no pueda realizarse el registro de un nuevo alquiler cuando el cliente ya haya realizados tres alquileres en un mismo año natural, según la R.N.05.
 
 ### R.F.10. Gestionar devoluciones
 
@@ -252,7 +252,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que el técnico pueda realizar el **cierre** de una incidencia cuando el problema haya sido solucionado.
 - Se debe comprobar que una incidencia tras su **cierre** deje de aparecer en el listado de incidencias abiertas.
 - Si se utilizan criterios de búsqueda, se debe comprobar que el **limpiado** de los filtros permita volver a visualizar todas las incidencias correspondientes.
-- Se debe comprobar que al registrar una revisión o incidencia, esta quede conectada con la solicitud previa realizada por el cliente.
+- Se debe comprobar que al registrar una revisión o incidencia, esta quede asociada al dispositivo y, si se produjo durante un alquiler, a dicho alquiler.
 
 ### R.F.12. Gestionar reacondicionamientos
 
@@ -278,13 +278,13 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Como** administrador de la plataforma,
 
-**quiero** disponer de la información de los usuarios registrados. Esta información incluye su identificador, nombre, apellidos, correo electrónico, contraseña, teléfono, y tipo de usuario
+**quiero** disponer de la información de los usuarios registrados. Esta información incluye su identificador, nombre, apellidos, correo electrónico, contraseña, teléfono, tipo de usuario y en el caso de los clientes, deuda
 
 **para** poder conocer a las personas que participan en las operaciones de la plataforma.
 
 **Prueba de aceptación**
 - Se debe comprobar que cada usuario tenga un identificador único.
-- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña,  teléfono y tipo de usuario.
+- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña,  teléfono , tipo de usuario y deuda (clientes).
 - Se debe comprobar que un usuario pueda estar identificado como cliente, administrador o técnico de reacondicionamiento.
 - Se debe comprobar que la información de un usuario registrado pueda consultarse posteriormente.
 
@@ -294,7 +294,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **quiero** almacenar la información correspondiente a los modelos de dispositivos disponibles en el catálogo, incluyendo su identificador, marca, modelo, categoría, descripción y características principales, 
 
-**para** disponer de la información necesaria para describir los quipos ofrecidos por la plataforma .
+**para** disponer de la información necesaria para describir los equipos ofrecidos por la plataforma .
 
 **Prueba de aceptación**
 - Se debe comprobar que cada modelo tenga un identificador único.
@@ -369,16 +369,16 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Como** administrador de la plataforma,
 
-**quiero** disponer de la información sobre los reacondicionamientos realizados a los dispositivos, incluyendo el identificador, el dispositivo afectado, fecha, problemas detectados, actualizaciones realizadas y estado resusltante
+**quiero** disponer de la información sobre los reacondicionamientos realizados a los dispositivos, incluyendo el identificador, el dispositivo afectado, fecha, problemas detectados, actualizaciones realizadas y estado resultante
 
 **para** mantener un historial de las intervenciones realizadas sobre cada dispositivo.
 
 **Prueba de aceptación**
-- se debe comprobar que cada reacondicionamiento tenga un identificador único.
+- Se debe comprobar que cada reacondicionamiento tenga un identificador único.
 - Se debe comprobar que esté asociado a un dispositivo existente.
 - Se debe comprobar que se almacene la fecha de realización.
 - Se debe comprobar que puedan almacenarse los problemas detectados y las actuaciones o reparaciones realizadas.
-- Se debe comprobar que se registre el estado resultante del dipositivo.
+- Se debe comprobar que se registre el estado resultante del dispositivo.
 - Se debe comprobar que puedan consultarse posteriormente los reacondicionamientos realizados sobre un dispositivo.
 
 #### R.I.08. Información de incidencias y solicitudes
@@ -426,7 +426,8 @@ Un cliente no podrá realizar más de tres alquileres de dispositivos durante un
 | --- | --- | --- | --- |
 | **RF01.** Dispositivos disponibles | **RF04.** Alquiler activo de un cliente | **RF02.** Historial de alquileres de  un dispositivo | **RF08.** Gestión de dispositivos |
 | **RF03.** Información de un dispositivo | **RF06.** Alquileres próximos a vencer | **RF05.** Incidencias abiertas | **RF09.** Gestionar alquileres |
-|   | **RF10.** Gestionar devoluciones | **RF07.** Dispositivos con mayor reutilización | **RF11.** Gestionar incidencias |
+|   | **RF10.** Gestionar devoluciones | **RF07.** Dispositivos con mayor reutilización |   |
+|   |   | **RF11.** Gestionar incidencias |   |
 |   |   | **RF12.** Gestionar reacondicionamientos |   |
 
 
@@ -483,7 +484,7 @@ Un cliente no podrá realizar más de tres alquileres de dispositivos durante un
 ### 5.2. Escenarios de prueba
 
 **Nota sobre el cálculo de atributos derivados**
-- dispositivo./estado: Se evalúa dinámicamente como en_mantenimiento si posee una incidencia con estado=abierta ; toma el valor alquilado cuando está asociado a un alquiler en estado activo; o permanece disponible en cualquier otro estado.
+- dispositivo./estado: Se evalúa dinámicamente como enMantenimiento si posee una incidencia con estado=abierta ; toma el valor alquilado cuando está asociado a un alquiler en estado activo; o permanece disponible en cualquier otro estado.
 - alquiler./fechaFin: Se completa únicamente al registrarse la devolución real del dispositivo, conmutando el estado del contrato de activo a finalizado.
 
 #### E1. Alquiler válido
@@ -500,7 +501,7 @@ classDiagram
         deuda = 0.00
     }
     class dispositivo1["dispositivo1 : dispositivo"]{
-        condicion = reacondicionado A
+        condición = Excelente
         estado = alquilado
     }
     class alquiler1["alquiler1 : alquiler"]{
@@ -509,39 +510,33 @@ classDiagram
         precioAplicado = 120.00
         fechaFin = NULL
         fechaPago = 2026-11-01
-        estado = activo
+        estado = alquilado
     }
     oscar --> alquiler1 : realiza
     dispositivo1 --> alquiler1 : es objeto de
-````
+```
 **Reglas de negocio comprobadas:** RN-01, RN-02, RN-03, RN-04, RN-05 (satisfechas).
 
 #### E2. Alquileres con fechas solapadas
 
-**Descripción:** El dispositivo1 tiene el contrato alquiler1 en estado activo para el periodo 01-11-2026 al 30-11-2026. se intenta registrar un segundo alquiler (alquiler2) sobre una misma unidad física para el tramo del 15-11-2026 al 15-12-2026. El sistema detecta una superposición de fechas y bloque la solicitud en aplicación de la regla RN-01. El objeto alquiler2 no llega a crearse.
+**Descripción:** El dispositivo1 tiene el contrato alquiler1 en estado activo para el periodo 01-11-2026 al 01-12-2026. se intenta registrar un segundo alquiler (alquiler2) sobre esa misma unidad física para el tramo del 15-11-2026 al 15-12-2026. El sistema detecta una superposición de fechas y bloquea la solicitud en aplicación de la regla RN-01. El objeto alquiler2 no llega a crearse.
 
 **Diagrama de objetos UML**
- ```mermaid
+```mermaid
 classDiagram
     class dispositivo1["dispositivo1 : dispositivo"]{
-        condicion = reacondicionado A
-        estado = activo
+        condición = excelente
+        estado = alquilado
         }
     class alquiler1["alquiler1 : alquiler"]{
         fechaInicio = 2026-11-01
-        fechaPrevistFin = 2026-12-01
+        fechaPrevistaFin = 2026-12-01
         precioAplicado = 120.00
         fechaFin = NULL
         fechaPago = 2026-11-01
-        estado = alquilado
-    }
-    class alquiler2["alquiler2 : alquiler"]{
-        fechaInicio = 2026-11-15
-        fechaPrevistaFin = 2026-12-15
-        estado = rechazado
-    }
+        estado = activo
+
     dispositivo1 -->alquiler1 : es objeto de
-    dispositivo2 ..> alquiler2 : intenta asociarse
 ```
 
 **Resultado esperado:** Mensaje de error 'Transacción denegada: el dispositivo ya se encuentra alquilado en el periodo seleccionado.'
@@ -550,14 +545,14 @@ classDiagram
 
 #### E.3 Intento del alquiler con deuda superior a 100€ 
 
-**Descripción:** La cliente Julia Menú García solicita alquilar una tablet. Durante la verificación, el sistema comprueba que registra un saldo impagado de 140.00€ . Al superar el límite máximo de deuda de 100.00€, la plataforma rechaza la operación violando la regla RN-02. El contrato alquiler3 no se genera y el equipo se mantiene en estado dispoenible.
+**Descripción:** La cliente Julia Menú Díaz solicita alquilar una tablet. Durante la verificación, el sistema comprueba que registra un saldo impagado de 140.00€ . Al superar el límite máximo de deuda de 100.00€, la plataforma rechaza la operación violando la regla RN-02. El contrato alquiler3 no se genera y el equipo se mantiene en estado disponible.
 
 **Diagrama de objetos UML (Intento de registro)**
 ```mermaid
 classDiagram
     class julia["julia : cliente"]{
         nombre = Julia
-        apellidos = Menú García
+        apellidos = Menú Díaz
         email = juliamg@mail.com
         deuda = 140.00
     }
@@ -565,12 +560,6 @@ classDiagram
         condicion = Excelente
         estado = disponible
     }
-    class alquiler3["alquiler3 : alquiler"]{
-        precioAplicado = 45.00
-        estado = rechazado
-    }
-    julia --> alquiler3 : intenta realizar
-    dispositivo2 ..> alquiler3 : se intenta alquilar
 ```
 
 **Mensaje esperado:** Mensaje de error "Solicitud rechazada: la cliente acumula una deuda mayor al límite de 100.00€."
@@ -579,7 +568,7 @@ classDiagram
 
 #### E4. Intento de segundo alquiler simultáneo
 
-**Descripción:** La cliente Irene Gómez Mayor mantiene actualmente el alquier4 en estado activo asociado a una tablet Apple. Sin concluir dicho periodo, trata de realizar la reserva paralela de un ordenador portátil HP que se encuentra en estado disponible. El sistema rechaza la transacción en cumplimiento de la regla RN-03. El segundo objeto (alquiler5), no llega a crearse.
+**Descripción:** La cliente Irene Gómez Mayor mantiene actualmente el alquiler4 en estado activo asociado a una tablet Apple. Sin concluir dicho periodo, trata de realizar la reserva paralela de un ordenador portátil HP que se encuentra en estado disponible. El sistema rechaza la transacción en cumplimiento de la regla RN-03. El segundo objeto (alquiler5), no llega a crearse.
 
 **Diagrama de objetos UML**
 ```mermaid
@@ -595,24 +584,19 @@ classDiagram
         estado = activo
     }
     class dispositivo3["dispositivo3 : dispositivo"]{
-        condicion = seminuevo
-        estado = disponible
-    }
-    class alquiler5["alquiler5 : alquiler"]{
-        estado = rechazado
+        condicion = Bueno
+        estado = Disponible
     }
     irene --> alquiler4 : realiza
-    irene ..> alquiler5 : intenta realizar
-    dispositivo3 ..> alquiler5 : se intenta alquilar
 ```
 
-**Resultado esperado:** Mensaje de error "Operación no permitida: el cliente ya dispone de un alquiler activo en curso."
+**Resultado esperado:** Mensaje de error "Operación no permitida: la clienta ya dispone de un alquiler activo en curso."
 
 **Regla de negocio comprobada:** RN-03 (violada).
 
 #### E5. Cuarto alquiler dentro del mismo año natural
 
-**Descripción:** El cliente Mario Vaquerizo Caro ha completado tres alquileres previos (alquiler6, alquiler7, alquiler8) finalizados a lo largo del año 2026. El 20/11/2026 intenta tramitar un cuarto alquiler (alquiler9). El sistema contabiliza sus operaciones en el año natural y bloquea la reserva al violar la regla RN-05. El objeto alquiler9 no llega a instanciarse.
+**Descripción:** El cliente Mario Vaquerizo Caro ha completado tres alquileres previos (alquiler6, alquiler7, alquiler8) finalizados a lo largo del año 2026. El 20/11/2026 intenta tramitar un cuarto alquiler (alquiler9). El sistema contabiliza sus operaciones en el año natural y bloquea la reserva al violar la regla RN-05. El alquiler no llega a crearse.
 
 **Diagrama de objetos UML**
 
@@ -632,31 +616,26 @@ classDiagram
         estado = finalizado
     }
     class alquiler8["alquiler8 : alquiler"]{
-        fechaInicio = 2029-09-03
+        fechaInicio = 2026-09-03
         estado = finalizado
-    }
-    class alquiler9["alquiler9 : alquiler"]{
-        fechaInicio = 2026-11-21
-        estado = rechazado
     }
 
     mario --> alquiler6 : realiza
     mario --> alquiler7 : realiza
     mario --> alquiler8 : realiza
-    mario ..> alquiler : intenta realizar
 ```
 
- **Resultado esperado: ** Error "Operación rechazada: se ha alcanzado el límite de 3 alquileres en el año natural 2026."
+**Resultado esperado:** Error "Operación rechazada: se ha alcanzado el límite de 3 alquileres en el año natural 2026."
 
- **Regla de negocio comprobada: **RN-05 (violada).
+**Regla de negocio comprobada:**RN-05 (violada).
 
- #### E6. Devolución con registro de incidencia técnica
+#### E6. Devolución con registro de incidencia técnica
 
- **Descripción:** El cliente Jacobo Rico Muela entrega el equipo dispositivo4 (tablet iPad) al finalizar su contrato. Se registra la fecha real de la devolución (/fechaFin = 2026-10-02) y el contrato alquiler10 conmuta a estado finalizado. En la inspección técnica de entrada se detecta una avería y se genera una incidencia incidencia1. Al existir una incidencia no resuelta, el atributo derivado del equipo pasa automáticamente a /estado = en_mantenimiento.
+**Descripción:** El cliente Jacobo Rico Muela entrega el equipo dispositivo4 (tablet iPad) al finalizar su contrato. Se registra la fecha real de la devolución (fechaFin = 2026-10-02) y el contrato alquiler10 conmuta a estado finalizado. En la inspección técnica de entrada se detecta una avería y se genera una incidencia incidencia1. Al existir una incidencia no resuelta, el estado del equipo pasa automáticamente a estado = enMantenimiento.
 
- **Diagrama de objetos UML**
- ```mermaid
- classDiagram
+**Diagrama de objetos UML**
+```mermaid
+classDiagram
     class jacobo["jacobo : cliente"]{
         nombre = Jacobo
         apellidos = Rico Muela
@@ -670,7 +649,7 @@ classDiagram
         fechaInicio = 2026-10-02
         fechaPrevistaFin = 2026-11-02
         fechaFin = 2026-11-02
-        estado 0 finalizado
+        estado = finalizado
     }
     class incidencia1["incidencia1 : incidencia"]{
         descripcionProblema = Puerto USB roto
@@ -680,7 +659,8 @@ classDiagram
     }
     jacobo --> alquiler10 : realiza
     dispositivo4 --> alquiler10 : es objeto de
-    incidencia1 --> alquiler10 : ocurrida en
+    incidencia1 --> alquiler10 : ocurre en
+    dispositivo4 --> incidencia1 : tiene  
 ```
 
 **Regla de negocio comprobada:** RN-04 (satisfecha).

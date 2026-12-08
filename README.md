@@ -535,7 +535,7 @@ classDiagram
         fechaFin = NULL
         fechaPago = 2026-11-01
         estado = activo
-
+    }
     dispositivo1 -->alquiler1 : es objeto de
 ```
 
@@ -671,17 +671,33 @@ classDiagram
 
 - Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos.
 
-| | cliente | realiza  | Restricción (cliente)  | dispositivo  | es objeto de  | Restricción (dispositivo) | modeloDispositivo | alquiler | incidencia | ocurrida en |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| RI-1  | X | | X (`deuda`) | | | | | | | |
-| RI-2  | | | | X | | | X | | | |
-| RI-3  | X | X | | | X | | | X | | |
-| RI-4  | | | | | | | | | X | X |
-| RN-1  | | | | X | X | X (`/estado`) | | X | | |
-| RN-2  | X | X | X (`deuda <= 100€`)| | | | | X | | |
-| RN-3  | X | X | X (`máx 1 activo`) | | | | | X | | |
-| RN-4  | | | | X | | X (`/estado = en-mantenimiento`) | | | X | X |
-| RN-5  | X | X | X (`máx 3año`) | | | | | X | | |
+| | Usuario/Cliente/Administrador | realiza  | Restricción (cliente)  | Dispositivo  | es objeto de  | Restricción (dispositivo) | ModeloDispositivo | Alquiler | Devolución | Incidencia | tiene | ocurre en |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| R.I.01  | X | | | | | | | | | | | |
+| R.I.02  | | | | | | | X | | | | | | 
+| R.I.03  | | | | X | | | X | | | | | |
+| R.I.04  | | | | | | | X | X | | | | |
+| R.I.05  | X | X | | X | X | | | X | | | | | 
+| R.I.06  | | | | | | | | X | X | | | |
+| R.I.07  | | | | X | | | | | | X | X | |
+| R.I.08  | | | | X | | | | | | X | X | X |
+| R.F.01  | | | | X | | X (`estado='disponible`) | X | | | | | |
+| R.F.02  | | | | X | X | | | X | X | | | |
+| R.F.03  | | | | X | X | X (`estado`) | X | X | | | | |
+| R.F.04  | X | X | | X | X | | | X | | | | |
+| R.F.05  | | | | X | | | | | | X | X | |
+| R.F.06  | X | X | | X | X | | | X | | | | |
+| R.F.07  | | | | X | X | | X | X | | | | |
+| R.F.08  | | | | X | | | X | | | | | |
+| R.F.09  | X | X | | X | X | | | X | | | | |
+| R.F.10  | | | | X | | | | X | X | | | |
+| R.F.11  | | | | X | | | | X | | X | X | X |
+| R.F.12  | | | | X | | | | | | X | X | |
+| R.N.01  | | | | X | X | X (`estado`) | | X | | | | |
+| R.N.02  | X | X | X (`deuda <= 100€`)| | | | | X | | | | |
+| R.N.03  | X | X | X (`máx 1 activo`) | | | | | X | | | | |
+| R.N.04  | | | | X | | X (`estado = enMantenimiento`) | | | | X | X | |
+| R.N.05  | X | X | X (`máx 3/año`) | | | | | X | | | | |
 
 -- fin entregable 2 --
 

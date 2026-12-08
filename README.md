@@ -672,7 +672,7 @@ classDiagram
 - Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos.
 
 | | Usuario/Cliente/Administrador | realiza  | Restricción (cliente)  | Dispositivo  | es objeto de  | Restricción (dispositivo) | ModeloDispositivo | Alquiler | Devolución | Incidencia | tiene | ocurre en |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
 | R.I.01  | X | | | | | | | | | | | |
 | R.I.02  | | | | | | | X | | | | | | 
 | R.I.03  | | | | X | | | X | | | | | |

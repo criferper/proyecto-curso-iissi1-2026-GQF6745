@@ -1,6 +1,6 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
--- 4. Script de creación de triggers (MariaDB)
--- =====================================================================
+-- 4. Script de creación de triggers 
+-- ==========================================================
 -- Los triggers implementan:
 --   a) las reglas de negocio R.N.01 - R.N.05
 --   b) restricciones del modelo conceptual que no se pueden expresar con
@@ -14,9 +14,9 @@ USE alquileresVeca;
 
 DELIMITER //
 
--- =====================================================================
+-- ==========================================
 -- a) REGLAS DE NEGOCIO
--- =====================================================================
+-- =========================================================
 
 -- ---------------------------------------------------------------------
 -- R.N.01 No puede haber dos alquileres del mismo dispositivo al mismo tiempo.
@@ -160,7 +160,7 @@ BEGIN
     WHERE dispositivoId = NEW.dispositivoId;
 END //
 
--- ---------------------------------------------------------------------
+-- -----------------------------------------------------------------
 -- Devoluciones: solo se puede devolver un alquiler activo y la fecha de
 -- devolución no puede ser anterior al inicio del alquiler.
 -- ---------------------------------------------------------------------
@@ -266,8 +266,8 @@ END //
 
 -- ---------------------------------------------------------------------
 -- Jerarquía de usuarios {incompleta, disjunta}: un usuario no puede ser
--- cliente y administrador a la vez (sí puede no ser ninguno: incompleta).
--- ---------------------------------------------------------------------
+-- cliente y administrador a la vez (sí puede no ser ninguno: incompletaa).
+-- -----------------------------------------------------------------
 CREATE OR REPLACE TRIGGER tDisjuntaClientes
 BEFORE INSERT ON Clientes
 FOR EACH ROW

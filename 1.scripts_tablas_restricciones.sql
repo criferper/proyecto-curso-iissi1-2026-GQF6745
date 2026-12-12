@@ -1,13 +1,13 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
 -- 1. Script de creación de tablas y restricciones (MariaDB)
--- =====================================================================
+-- ==============================================================
 -- Orden de ejecución de los scripts:
 --   1.scripts_tablas_restricciones.sql
 --   2.scripts_funciones_procedimientos.sql
 --   3.scripts_cursores_consultas.sql
 --   4.scripts_triggers.sql
 --   5.script_poblado_tablas.sql
--- =====================================================================
+-- ===========================================
 
 SET NAMES utf8mb4;
 
@@ -25,11 +25,11 @@ DROP TABLE IF EXISTS Administradores;
 DROP TABLE IF EXISTS Clientes;
 DROP TABLE IF EXISTS Usuarios;
 
--- ---------------------------------------------------------------------
+-- ------------------------------------------------------------
 -- JERARQUÍA DE USUARIOS {incompleta, disjunta}
 -- Estrategia: una relación para cada clase de la jerarquía
 -- (Usuarios, Clientes, Administradores). Ver README 7.1
--- ---------------------------------------------------------------------
+-- ---------------------------------------------------------
 
 -- Usuario (R.I.01)
 CREATE TABLE Usuarios (
@@ -88,16 +88,16 @@ CREATE TABLE Dispositivos (
         ON DELETE CASCADE ON UPDATE CASCADE
 );
 
--- ---------------------------------------------------------------------
+-- ---------------------------------------------------------
 -- ALQUILERES Y DEVOLUCIONES
--- ---------------------------------------------------------------------
+-- -----------------------------------------------
 
 -- Alquiler (R.I.05)
 -- fechaFin [0..1]: fecha real de fin. Se rellena al registrar la devolución (trigger).
 CREATE TABLE Alquileres (
     alquilerId       INT PRIMARY KEY AUTO_INCREMENT,
     clienteId        INT NOT NULL,                                       -- asociación "realiza"
-    dispositivoId    INT NOT NULL,                                       -- asociación "es objeto de"
+    dispositivoId    INT NOT NULL,                                       -- asociacion "es  objeto de"
     fechaInicio      DATE NOT NULL,
     fechaPrevistaFin DATE NOT NULL,
     precioAplicado   DECIMAL(8,2) NOT NULL,
@@ -132,9 +132,9 @@ CREATE TABLE Devoluciones (
     CONSTRAINT uq_devoluciones_alquiler UNIQUE (alquilerId)              -- AK
 );
 
--- ---------------------------------------------------------------------
+-- ---------------------------------------------------
 -- INCIDENCIAS
--- ---------------------------------------------------------------------
+-- --------------------------------------------------
 
 -- Incidencia (R.I.08)
 CREATE TABLE Incidencias (

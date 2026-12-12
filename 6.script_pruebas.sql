@@ -1,8 +1,8 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
--- 6. Script de pruebas (OPCIONAL, para la defensa)
+-- 6. Script de pruebas 
 -- =====================================================================
--- Ejecutar DESPUÉS de los scripts 1-5.
--- Cada prueba indica el resultado esperado. Las pruebas NEGATIVAS deben
+-- Ejecutar después de los scripts 1-5.
+-- Cada prueba indica el resultado esperado. Las pruebas negativas deben
 -- devolver el error indicado (ERROR 1644 con el mensaje de la regla).
 -- Para lanzar el fichero completo sin que se pare en el primer error:
 --     mariadb --force < 6.script_pruebas.sql

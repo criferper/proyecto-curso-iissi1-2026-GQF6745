@@ -1,16 +1,16 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
 -- 2. Script de creación de funciones y procedimientos (MariaDB)
--- =====================================================================
+-- ====================================================
 SET NAMES utf8mb4;
 USE alquileresVeca;
 
 DELIMITER //
 
--- =====================================================================
+-- ======================================================
 -- FUNCIONES
 -- Devuelven un valor y NO modifican datos. Se usan en consultas,
 -- procedimientos y triggers.
--- =====================================================================
+-- ==============================================================
 
 -- Indica si un dispositivo tiene alguna incidencia abierta (R.N.04)
 CREATE OR REPLACE FUNCTION fTieneIncidenciaAbierta(pDispositivoId INT)
@@ -58,7 +58,7 @@ BEGIN
             WHERE clienteId = pClienteId AND YEAR(fechaInicio) = pAnio);
 END //
 
--- =====================================================================
+-- =============================================================
 -- PROCEDIMIENTOS
 -- Se ejecutan con CALL y pueden modificar datos.
 -- Todos siguen el mismo patrón: transacción + manejador de errores
@@ -66,7 +66,7 @@ END //
 -- Las reglas de negocio las comprueban los triggers (script 4), por lo
 -- que se cumplen tanto si se usan estos procedimientos como si se hace
 -- un INSERT/UPDATE directo.
--- =====================================================================
+-- ============================================================
 
 -- R.I.01 Alta de un usuario (cliente o administrador).
 -- Inserta en Usuarios y en su subclase: o se hacen las dos inserciones o ninguna.

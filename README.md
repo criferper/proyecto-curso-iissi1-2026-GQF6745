@@ -90,7 +90,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que el cliente pueda **filtrar** los dispositivos por categoría y marca.
 - Se debe comprobar que los dispositivos alquilados, en mantenimiento o dados de baja no aparezcan en el **listado** de dispositivos disponibles.
 - Se debe comprobar que al realizar el **limpiado** de los filtros aplicados, vuelvan a mostrarse todos los recursos tecnológicos disponibles.
-- Se debe comprobar que, si ningún dispositivos cumple los filtros seleccionados el sistema muestre un **listado** vacío e informe de que no existen resultados.
+- Se debe comprobar que, si ningún dispositivo cumple los filtros seleccionados el sistema muestre un **listado** vacío e informe de que no existen resultados.
 
 ### R.F.02 Historial de alquileres de un dispositivo
 
@@ -98,7 +98,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **quiero** consultar el historial de alquileres de un dispositivo concreto
 
-**para** conocer su trayectoria de uso previa y evaluar su estado de desgate antes de volver a estar disponible en la plataforma de alquiler.
+**para** conocer su trayectoria de uso previa y evaluar su estado de desgaste antes de volver a estar disponible en la plataforma de alquiler.
 
 **Prueba de aceptación**
 
@@ -123,7 +123,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 -Se debe comprobar que, cuando una característica opcional no tenga información registrada, la **consulta** pueda realizarse correctamente mostrando dicha información como no especificada.
 -Se debe comprobar que un dispositivo dado de **baja** no aparezca como disponible para el alquiler.
 
-### R.F.04. Alquiler activo en un cliente
+### R.F.04. Alquiler activo de un cliente
 
 **Como** administrador de la plataforma
 
@@ -133,7 +133,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 - Se debe comprobar que el administrador pueda realizar la **consulta** de un alquiler activo de un cliente registrado.
-- Se debe comprobar que en la **consulta** se muestre el dispositivo alquilado y la información necesaria para el realizar el seguimiento del alquiler.
+- Se debe comprobar que en la **consulta** se muestre el dispositivo alquilado y la información necesaria para realizar el seguimiento del alquiler.
 - Se debe comprobar que el alquiler mostrado en la **consulta** corresponde al cliente seleccionado.
 - Se debe comprobar que, si se intenta realizar la **consulta** de un cliente no registrado, el sistema informa de que el cliente no existe.
 - Si existen criterios de búsqueda del cliente se debe comprobar que su **limpiado** permita realizar una nueva consulta.
@@ -162,12 +162,12 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **para** ponerme en contacto con los clientes y gestionar la renovación o recogida de los dispositivos antes de que finalice el contrato
 
-**Pruebas de aceptción**
+**Pruebas de aceptación**
 - Se debe comprobar que el administrador pueda realizar la **consulta** de los alquileres cuya fecha prevista de finalización se encuentre próxima.
 - Se debe comprobar que el sistema muestre un **listado** de los alquileres próximos a vencer junto con el cliente y dispositivos correspondientes.
 - Se debe comprobar que el administrador pueda **filtrar** el listado mediante un intervalo de fechas.
 - Se debe comprobar que el sistema impida realizar la **consulta** cuando el rango de fechas no sea válido.
-- Se debe comprobar que, si ningún alquiler finaliza dentro del periodo seleccionado,el sistema muestra un **listado** vacío.
+- Se debe comprobar que, si ningún alquiler finaliza dentro del periodo seleccionado, el sistema muestra un **listado** vacío.
 - Se debe comprobar que, al realizar el **limpiado** del intervalo o de los filtros utilizados, la consulta vuelva a su estado inicial.
 
 ### R.F.07. Dispositivos con mayor reutilización
@@ -217,7 +217,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que no pueda realizarse el **registro** de un alquiler para un dispositivo que no se encuentra disponible.
 - Se debe comprobar que no pueda realizarse el **registro** de un nuevo alquiler para un cliente que ya tenga un alquiler activo.
 - Si existen filtros de búsqueda, se debe comprobar que su **limpiado** permita volver a visualizar todos los alquileres.
-- Se debe comprobar que no pueda realizarse el registro de un nuevo alquiler cuando el cliente ya haya realizados tres alquileres en un mismo año natural, según la R.N.05.
+- Se debe comprobar que no pueda realizarse el registro de un nuevo alquiler cuando el cliente ya haya realizado tres alquileres en un mismo año natural, según la R.N.05.
 
 ### R.F.10. Gestionar devoluciones
 
@@ -228,13 +228,13 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 **para** controlar la finalización de los alquileres y el estado en el que se devuelven los dispositivos.
 
 **Pruebas de aceptación**
--Se debe comprobar que el administrador pueda realizar el **registro** de una devolución asociada a un alquiler existente.
--Se debe comprobar que pueda realizar la **consulta** de una devolución registrada.
--Se debe comprobar que el sistema permita obtener un **listado** de las devoluciones realizadas.
--Se debe comprobar que el administrador pueda realizar la **modificación** de los datos permitidos de una devolución.
--Se debe comprobar que no pueda realizarse el **registro** de una segunda devolución para un alquiler que ya tenga una devolución asociada.
--Se debe comprobar que, al realizar el **registro** de la devolución, el alquiler correspondiente quede identificado como finalizado.
--Si existen filtros de búsqueda, se debe comprobar que su **limpiado** permita volver a mostrar todas las devoluciones.
+- Se debe comprobar que el administrador pueda realizar el **registro** de una devolución asociada a un alquiler existente.
+- Se debe comprobar que pueda realizar la **consulta** de una devolución registrada.
+- Se debe comprobar que el sistema permita obtener un **listado** de las devoluciones realizadas.
+- Se debe comprobar que el administrador pueda realizar la **modificación** de los datos permitidos de una devolución.
+- Se debe comprobar que no pueda realizarse el **registro** de una segunda devolución para un alquiler que ya tenga una devolución asociada.
+- Se debe comprobar que, al realizar el **registro** de la devolución, el alquiler correspondiente quede identificado como finalizado.
+- Si existen filtros de búsqueda, se debe comprobar que su **limpiado** permita volver a mostrar todas las devoluciones.
 
 ### R.F.11. Gestionar incidencias
 
@@ -284,7 +284,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 - Se debe comprobar que cada usuario tenga un identificador único.
-- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña,  teléfono , tipo de usuario y deuda (clientes).
+- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña, teléfono , tipo de usuario y deuda (clientes).
 - Se debe comprobar que un usuario pueda estar identificado como cliente, administrador o técnico de reacondicionamiento.
 - Se debe comprobar que la información de un usuario registrado pueda consultarse posteriormente.
 
@@ -306,7 +306,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Como** administrador de la plataforma,
 
-**quiero** almacenar la información sobre el identificador, estado, condición y disponibilidad de cada dispositivo
+**quiero** almacenar la información sobre el identificador, estado y condición de cada dispositivo
 
 **para** controlar individualmente cada unidad física ofrecida por la plataforma.
 
@@ -335,7 +335,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Como** administrador de la plataforma,
 
-**quiero** almacenar la información correspondiente a los alquileres que incluya su identificador, cliente, dispositivo, fecha de inicio, fecha prevista de finalización, tarifa aplicada, precio y estado del alquiler.
+**quiero** almacenar la información correspondiente a los alquileres que incluya su identificador, cliente, dispositivo, fecha de inicio, fecha prevista de finalización, fecha de finalización real, tarifa aplicada, precio, fecha de pago y estado del alquiler.
 
 **para** poder hacer un seguimiento de los alquileres gestionados por la plataforma.
 
@@ -348,6 +348,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que pueda conocerse si el alquiler se encuentra activo o finalizado.
 - Se debe comprobar que la información almacenada permita consultar los alquileres próximos a vencer.
 - Se debe comprobar que la información almacenada permita conocer el número de alquileres realizados por un cliente en un mismo año natural.
+- Se debe comprobar que la fecha de finalización real se registre al registrarse la deevolución.
 
 #### R.I.06. Información de devoluciones
 
@@ -381,18 +382,17 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que se registre el estado resultante del dispositivo.
 - Se debe comprobar que puedan consultarse posteriormente los reacondicionamientos realizados sobre un dispositivo.
 
-#### R.I.08. Información de incidencias y solicitudes
+#### R.I.08. Información de incidencias
 
 **Como** administrador de la plataforma,
 
-**quiero** conocer la información sobre las solicitudes e incidencias detectadas en los aparatos tecnológicos, incluyendo el dispositivo afectado, solicitud del cliente, la descripción del problema, fecha de apertura, fecha de cierre, estado y el alquiler durante el cual se produjo
+**quiero** conocer la información sobre las incidencias detectadas en los aparatos tecnológicos, incluyendo el dispositivo afectado, la descripción del problema, fecha de apertura, fecha de cierre, estado y el alquiler durante el cual se produjo
 
 **para** poder hacer un seguimiento de los problemas detectados en los dispositivos y conectar las revisiones técnicas con la solicitud realizada por el cliente.
 
 **Prueba de aceptación**
 - Se debe comprobar que cada incidencia tenga un identificador único.
 - Se debe comprobar que esté asociado a un dispositivo existente.
-- Se debe comprobar que la revisión o incidencia quede vinculada a la solicitud realizada por el cliente.
 - Se debe comprobar que se almacenen la descripción y fecha de apertura de la incidencia.
 - Se debe comprobar que la fecha de cierre se registre cuando la incidencia quede solucionada.
 - Se debe comprobar que pueda conocerse si la incidencia o revisión permanece abierta o ya está cerrada.
@@ -479,13 +479,13 @@ Un cliente no podrá realizar más de tres alquileres de dispositivos durante un
 
 ### 5.1. Diagramas de clases UML
 
-![Modelo conceptual Alquileres VECA](modelo_veca.jpeg)
+![Modelo conceptual Alquileres VECA](foto_modelado.jpeg)
 
 ### 5.2. Escenarios de prueba
 
 **Nota sobre el cálculo de atributos derivados**
-- dispositivo./estado: Se evalúa dinámicamente como enMantenimiento si posee una incidencia con estado=abierta ; toma el valor alquilado cuando está asociado a un alquiler en estado activo; o permanece disponible en cualquier otro estado.
-- alquiler./fechaFin: Se completa únicamente al registrarse la devolución real del dispositivo, conmutando el estado del contrato de activo a finalizado.
+- dispositivo.estado: Se actualiza automáticamente, pasa a enMantenimiento al abrirse una incidencia; a alquilado al activarse un alquiler; a disponible cuando se devuelve sin incidencias abiertas; y a baja cuando el administrador lo da de baja .
+- alquiler.fechaFin: Se completa con la fechaDevolución real del dispositivo, y el estado del alquiler pasa de activo a finalizado.
 
 #### E1. Alquiler válido
 

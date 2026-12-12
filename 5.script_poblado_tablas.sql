@@ -1,7 +1,7 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
 -- 5. Script de inserción de datos de prueba (MariaDB)
 -- =====================================================================
--- Todos los datos son VÁLIDOS: cumplen las restricciones y las reglas de
+-- Todos los datos son válidos: cumplen las restricciones y las reglas de
 -- negocio. Los casos que deben fallar se prueban aparte (6.script_pruebas.sql).
 --
 -- Los alquileres se insertan en orden cronológico y los finalizados se
@@ -24,9 +24,9 @@ TRUNCATE TABLE Clientes;
 TRUNCATE TABLE Usuarios;
 SET FOREIGN_KEY_CHECKS = 1;
 
--- ---------------------------------------------------------------------
+-- -------------------------------------------------
 -- USUARIOS
--- ---------------------------------------------------------------------
+-- ------------------------------------------------------------
 INSERT INTO Usuarios (usuarioId, nombre, apellidos, email, contraseña, telefono) VALUES
 (1,  'Oscar',    'Casas Pérez',      'oscar.casas@gmail.com',    'oscarPass2026', '611111111'),
 (2,  'Julia',    'Menú Díaz',        'juliamg@mail.com',         'juliaPass2026', '622222222'),
@@ -53,9 +53,9 @@ INSERT INTO Administradores (usuarioId) VALUES
 (8),
 (9);
 
--- ---------------------------------------------------------------------
+-- ------------------------------------------------------
 -- MODELOS Y DISPOSITIVOS
--- ---------------------------------------------------------------------
+-- -----------------------------------------------------------
 INSERT INTO ModelosDispositivo (modeloDispositivoId, marca, nombre) VALUES
 (1, 'Lenovo',  'ThinkPad E14'),
 (2, 'Apple',   'iPad Air'),
@@ -77,7 +77,7 @@ INSERT INTO Dispositivos (dispositivoId, modeloDispositivoId, condicion) VALUES
 (9, 3, 'aceptable');   -- HP Pavilion 15 (nunca alquilado)
 
 -- ---------------------------------------------------------------------
--- ALQUILERES, DEVOLUCIONES E INCIDENCIAS (orden cronológico)
+-- ALQUILERES, DEVOLUCIONES E INCIDENCIAS (En orden cronológico)
 -- ---------------------------------------------------------------------
 
 -- Pablo: dos alquileres en 2025
@@ -142,7 +142,7 @@ VALUES (9, 3, 3, '2026-12-01', '2026-12-31', 70.00, NULL);
 -- Baja del Dell XPS 13 (ya no se alquila, pero se conserva su historial)
 UPDATE Dispositivos SET estado = 'baja' WHERE dispositivoId = 7;
 
--- ---------------------------------------------------------------------
+-- -------------------------------------------
 -- Estado final esperado de los dispositivos:
 --   1 disponible | 2 enMantenimiento | 3 alquilado | 4 enMantenimiento
 --   5 disponible | 6 alquilado | 7 baja | 8 disponible | 9 disponible

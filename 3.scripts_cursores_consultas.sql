@@ -1,11 +1,11 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
 -- 3. Script de cursores y listados de consultas (MariaDB)
--- =====================================================================
+-- ===========================================================
 SET NAMES utf8mb4;
 USE alquileresVeca;
 
--- =====================================================================
--- VISTA AUXILIAR
+-- ============================================================
+-- Vista auxiliar
 -- Catálogo de dispositivos con su modelo, su estado y su ciclo de
 -- reutilización (nº de alquileres). La usan varios listados.
 -- =====================================================================
@@ -25,7 +25,7 @@ DELIMITER //
 -- =====================================================================
 -- LISTADOS Y CONSULTAS (requisitos funcionales R.F.01 - R.F.07)
 -- En los filtros opcionales, pasar NULL equivale a "limpiar" el filtro.
--- =====================================================================
+-- =============================================================
 
 -- R.F.01 Dispositivos disponibles, con filtros opcionales de marca y modelo
 -- (los alquilados, en mantenimiento o de baja no aparecen)
@@ -152,9 +152,9 @@ BEGIN
     ORDER BY numAlquileres DESC, dispositivoId;
 END //
 
--- =====================================================================
+-- =================
 -- CURSORES
--- =====================================================================
+-- ==================
 
 -- Cursor 1 (apoya R.F.06): genera un aviso por cada alquiler activo que
 -- vence en los próximos pDias días, para contactar con el cliente.
@@ -248,9 +248,9 @@ END //
 
 DELIMITER ;
 
--- =====================================================================
--- EJEMPLOS DE USO (descomentar para probar)
--- =====================================================================
+-- ==========================
+-- EJEMPLOS DE USO 
+-- =======================
 -- CALL pListarDispositivosDisponibles(NULL, NULL);          -- R.F.01 sin filtros
 -- CALL pListarDispositivosDisponibles('Lenovo', NULL);    -- R.F.01 filtrando por marca
 -- CALL pHistorialAlquileresDispositivo(1);                  -- R.F.02

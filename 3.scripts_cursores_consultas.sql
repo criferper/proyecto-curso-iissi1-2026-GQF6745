@@ -1,13 +1,13 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
 -- 3. Script de cursores y listados de consultas (MariaDB)
--- ===========================================================
+-- ============================================
 SET NAMES utf8mb4;
 USE alquileresVeca;
 
 -- ============================================================
 -- Vista auxiliar
 -- Catálogo de dispositivos con su modelo, su estado y su ciclo de
--- reutilización (nº de alquileres). La usan varios listados.
+-- reutilización (nº de alquileres), la usan varios listados.
 -- =====================================================================
 CREATE OR REPLACE VIEW vCatalogoDispositivos AS
 SELECT D.dispositivoId,
@@ -25,7 +25,7 @@ DELIMITER //
 -- =====================================================================
 -- LISTADOS Y CONSULTAS (requisitos funcionales R.F.01 - R.F.07)
 -- En los filtros opcionales, pasar NULL equivale a "limpiar" el filtro.
--- =============================================================
+-- ============================================
 
 -- R.F.01 Dispositivos disponibles, con filtros opcionales de marca y modelo
 -- (los alquilados, en mantenimiento o de baja no aparecen)

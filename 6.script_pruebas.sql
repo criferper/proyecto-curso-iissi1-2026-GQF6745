@@ -6,13 +6,12 @@
 -- devolver el error indicado (ERROR 1644 con el mensaje de la regla).
 -- Para lanzar el fichero completo sin que se pare en el primer error:
 --     mariadb --force < 6.script_pruebas.sql
--- Al terminar, volver a ejecutar 5.script_poblado_tablas.sql para dejar
+-- Al terminar, hay que volver a ejecutar 5.script_poblado_tablas.sql para dejar
 -- los datos como al principio.
--- =====================================================================
+-- ==============================================================
 SET NAMES utf8mb4;
 USE alquileresVeca;
-
--- =====================================================================
+-- ====================================================
 -- LISTADOS Y CONSULTAS (R.F.01 - R.F.07)
 -- =====================================================================
 SELECT '--- R.F.01 Dispositivos disponibles (sin filtros): esperado 1, 5, 8, 9' AS prueba;
@@ -63,7 +62,7 @@ CALL pAvisosVencimiento(30);
 SELECT '--- Cursor 2: informe de renovación (umbral 2 alquileres)' AS prueba;
 CALL pInformeRenovacionDispositivos(2);
 
--- =====================================================================
+-- =================================================================
 -- REGLAS DE NEGOCIO
 -- =====================================================================
 
@@ -107,9 +106,9 @@ CALL pRegistrarAlquiler(7, 1, '2027-01-14', '2027-02-14', 120.00);
 -- Se deshace para dejar a Pablo sin alquiler activo
 DELETE FROM Alquileres WHERE clienteId = 7 AND fechaInicio = '2027-01-14';
 
--- =====================================================================
+-- ====================================================================
 -- DEVOLUCIONES, INCIDENCIAS Y BAJAS
--- =====================================================================
+-- ===============================================================
 SELECT '--- R.F.10 POSITIVA: Irene devuelve el iPad 3 -> alquiler finalizado y dispositivo disponible' AS prueba;
 CALL pRegistrarDevolucion(9, '2026-12-20', 'bueno', NULL);
 SELECT alquilerId, estado, fechaFin FROM Alquileres WHERE alquilerId = 9;

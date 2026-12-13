@@ -48,8 +48,7 @@ Esta necesidad temporal de disponer de determinados dispositivos es habitualment
 <p align="center">
   <img src="veca_residuos.png" alt="Evolución de los residuos electrónicos en el mundo" width="800">
   <br>
-  <em>Figura 1. Evolución de los residuos electrónicos generados en el mundo. Fuente: ITU y UNITAR, The Global E-waste Monitor 2024 (gráfico de elaboración propia).</em>
-</p>
+
 
 Como respuesta a esta situación, proponemos una plataforma de alquiler temporal de aparatos electrónicos reacondicionados, ofreciendo una alternativa más económica, flexible y sostenible a la compra tradicional. Cada usuario podrá acceder al hardware que necesite, durante el periodo de tiempo necesario. De este modo, un mismo dispositivo será reutilizado por diferentes personas reduciendo su sustitución innecesaria.
 

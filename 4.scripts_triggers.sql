@@ -4,8 +4,7 @@ USE alquileresVeca;
 DELIMITER //
 
 -- R.N.01 No puede haber dos alquileres del mismo dispositivo al mismo tiempo.
--- Periodo de un alquiler: desde fechaInicio hasta fechaFin (si ya se ha
--- devuelto) o hasta fechaPrevistaFin (si sigue activo).
+-- Periodo de un alquiler: desde fechaInicio hasta fechaFin (si ya se ha devuelto) o hasta fechaPrevistaFin (si sigue activo).
 CREATE OR REPLACE TRIGGER tRN01_SolapamientoInsert
 BEFORE INSERT ON Alquileres
 FOR EACH ROW

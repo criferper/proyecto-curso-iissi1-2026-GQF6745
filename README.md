@@ -7,9 +7,7 @@
 <p align="center"><strong>Plataforma de alquiler temporal de dispositivos electrónicos reacondicionados</strong><br>
 Introducción a la Ingeniería del Software y los Sistemas de Información I · Universidad de Sevilla · Curso 2026/27</p>
 
-
-
-## Miembros del grupo L7-Grupo 7-Grupo 4 
+## Miembros del grupo (L7, Grupo 4)
 
 1. Cruz España, Victoria
 2. Gómez Núñez, Elena
@@ -238,7 +236,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que el sistema muestre un **listado** de los alquileres próximos a vencer junto con el cliente y dispositivos correspondientes.
 - Se debe comprobar que el administrador pueda **filtrar** el listado mediante un intervalo de fechas.
 - Se debe comprobar que el sistema impida realizar la **consulta** cuando el rango de fechas no sea válido.
-- Se debe comprobar que, si ningún alquiler finaliza dentro del periodo seleccionado,el sistema muestra un **listado** vacío.
+- Se debe comprobar que, si ningún alquiler finaliza dentro del periodo seleccionado, el sistema muestra un **listado** vacío.
 - Se debe comprobar que, al realizar el **limpiado** del intervalo o de los filtros utilizados, la consulta vuelva a su estado inicial.
 
 ### R.F.07. Dispositivos con mayor reutilización
@@ -355,7 +353,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 - Se debe comprobar que cada usuario tenga un identificador único.
-- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña,  teléfono, tipo de usuario y deuda (clientes).
+- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña, teléfono, tipo de usuario y deuda (clientes).
 - Se debe comprobar que un usuario pueda estar identificado como cliente, administrador o técnico de reacondicionamiento.
 - Se debe comprobar que la información de un usuario registrado pueda consultarse posteriormente.
 
@@ -463,10 +461,10 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 - Se debe comprobar que cada incidencia tenga un identificador único.
-- Se debe comprobar que esté asociado a un dispositivo existente.
+- Se debe comprobar que esté asociada a un dispositivo existente.
 - Se debe comprobar que se almacenen la descripción y fecha de apertura de la incidencia.
 - Se debe comprobar que la fecha de cierre se registre cuando la incidencia quede solucionada.
-- Se debe comprobar que pueda conocerse si la incidencia o revisión permanece abierta o ya está cerrada.
+- Se debe comprobar que pueda conocerse si la incidencia permanece abierta o ya está cerrada.
 - Se debe comprobar que, cuando la incidencia se produzca durante un alquiler, pueda quedar asociada al alquiler correspondiente.
 
 ### 4.1.2. Reglas de negocio
@@ -630,7 +628,7 @@ classDiagram
 
 **Regla de negocio comprobada:** RN-01 (violada).
 
-#### E3. Intento de alquiler con deuda superior a 100€ 
+#### E3. Intento de alquiler con deuda superior a 100€
 
 **Descripción:** La cliente Julia Menú Díaz solicita alquilar una tablet. Durante la verificación, el sistema comprueba que registra un saldo impagado de 140.00€. Al superar el límite máximo de deuda de 100.00€, la plataforma rechaza la operación violando la regla RN-02. El contrato alquiler3 no se genera y el equipo se mantiene en estado disponible.
 
@@ -755,9 +753,9 @@ classDiagram
     }
     jacobo --> alquiler10 : realiza
     dispositivo4 --> alquiler10 : es objeto de
-    alquiler10 *-- devolucion1
+    alquiler10 *-- devolucion1 : tiene
     incidencia1 --> alquiler10 : ocurre en
-    dispositivo4 --> incidencia1 : tiene  
+    dispositivo4 --> incidencia1 : tiene
 ```
 
 **Regla de negocio comprobada:** RN-04 (aplicada: con la incidencia abierta el dispositivo pasa a enMantenimiento y no podrá alquilarse hasta su cierre).
@@ -976,6 +974,8 @@ Triggers de `4.scripts_triggers.sql` frente a las reglas de negocio y las restri
 
 ### Fuentes consultadas
 
+- ITU y UNITAR (2024). *The Global E-waste Monitor 2024*. Unión Internacional de Telecomunicaciones y Instituto de las Naciones Unidas para Formación e Investigación (UNITAR). https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-waste-Monitor-2024.aspx
+- ITU y UNITAR (2024, 20 de marzo). *Global E-waste Monitor 2024: Electronic waste rising five times faster than documented e-waste recycling* [nota de prensa]. https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx
 - Temario de la asignatura IISSI-1, Universidad de Sevilla: Tema 4 (Requisitos), Tema 5 (Introducción al modelo conceptual), Tema 7 (Normalización), Tema 8 (Transformación del modelo conceptual en modelo relacional), Temas 10 y 11 (SQL y SQL avanzado), Tema 12 (Transacciones) y Tema 13 (Pruebas).
 - Documentación oficial de MariaDB. https://mariadb.com/kb/en/documentation/
 

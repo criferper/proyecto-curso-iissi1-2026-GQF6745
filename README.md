@@ -38,8 +38,6 @@ Introducción a la Ingeniería del Software y los Sistemas de Información I · 
 | 5 | Prototipo de la pantalla del catálogo (R.F.01) | 4. Catálogo de requisitos |
 | 6 | Diagrama de clases UML del modelo conceptual | 5. Modelo conceptual |
 
-**Ficheros SQL del proyecto** (ejecutar en este orden en MariaDB):
-`1.scripts_tablas_restricciones.sql` → `2.scripts_funciones_procedimientos.sql` → `3.scripts_cursores_consultas.sql` → `4.scripts_triggers.sql` → `5.script_poblado_tablas.sql` (y, opcionalmente, `6.script_pruebas.sql`).
 
 ## 1. Introducción al problema
 

@@ -1,6 +1,6 @@
 -- ALQUILERES VECA - Entregable 3
 -- 4. Script de creación de triggers 
--- ==========================================================
+-- =============================
 -- Los triggers implementan:
 --   a) las reglas de negocio R.N.01 - R.N.05
 --   b) restricciones del modelo conceptual que no se pueden expresar con

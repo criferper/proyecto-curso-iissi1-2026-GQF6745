@@ -128,7 +128,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 ### 4.1. Requisitos funcionales
 
-### R.F.01 Dispositivos disponibles
+### R.F.01. Dispositivos disponibles
 
 **Como** cliente
 
@@ -150,7 +150,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
   <em> Prototipo de la pantalla de R.F.01: listado de dispositivos disponibles con filtros y opción de limpiarlos.</em>
 </p>
 
-### R.F.02 Historial de alquileres de un dispositivo
+### R.F.02. Historial de alquileres de un dispositivo
 
 **Como** técnico de reacondicionamiento
 
@@ -160,11 +160,11 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 
--Se debe comprobar que el técnico pueda realizar la **consulta** del historial de alquileres de un dispositivo concreto.
--Se debe comprobar que el sistema muestre un **listado** de los alquileres realizados anteriormente con dichos dispositivos ordenado cronológicamente.
--Se debe comprobar que, mediante la **consulta** del historial pueda conocerse la condición en la que fue devuelto el recurso electrónico en cada alquiler finalizado.
--Se debe comprobar que si el dispositivo nunca ha sido alquilado, el sistema muestre un **listado** vacío e informe de que no existen alquileres anteriores.
--Si se utilizan criterios para localizar un dispositivo, se debe comprobar que su **limpiado** permite realizar una nueva búsqueda.
+- Se debe comprobar que el técnico pueda realizar la **consulta** del historial de alquileres de un dispositivo concreto.
+- Se debe comprobar que el sistema muestre un **listado** de los alquileres realizados anteriormente con dichos dispositivos ordenado cronológicamente.
+- Se debe comprobar que, mediante la **consulta** del historial pueda conocerse la condición en la que fue devuelto el recurso electrónico en cada alquiler finalizado.
+- Se debe comprobar que si el dispositivo nunca ha sido alquilado, el sistema muestre un **listado** vacío e informe de que no existen alquileres anteriores.
+- Si se utilizan criterios para localizar un dispositivo, se debe comprobar que su **limpiado** permite realizar una nueva búsqueda.
 
 ### R.F.03. Información de un dispositivo
 
@@ -175,13 +175,13 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 **para** ver si se ajusta a mis necesidades.
 
 **Prueba de aceptación**
--Se debe comprobar que el cliente pueda realizar la **consulta** del dispositivo seleccionado, y que durante esta se muestren las características correspondientes al modelo del dispositivo.
--Se debe comprobar que durante la **consulta** se muestre el precio del alquiler correspondiente.
--Se debe comprobar que durante la **consulta** se indique si el dispositivo se encuentre disponible para alquiler.
--Se debe comprobar que, cuando una característica opcional no tenga información registrada, la **consulta** pueda realizarse correctamente mostrando dicha información como no especificada.
--Se debe comprobar que un dispositivo dado de **baja** no aparezca como disponible para el alquiler.
+- Se debe comprobar que el cliente pueda realizar la **consulta** del dispositivo seleccionado, y que durante esta se muestren las características correspondientes al modelo del dispositivo.
+- Se debe comprobar que durante la **consulta** se muestre el precio del alquiler correspondiente.
+- Se debe comprobar que durante la **consulta** se indique si el dispositivo se encuentra disponible para alquiler.
+- Se debe comprobar que, cuando una característica opcional no tenga información registrada, la **consulta** pueda realizarse correctamente mostrando dicha información como no especificada.
+- Se debe comprobar que un dispositivo dado de **baja** no aparezca como disponible para el alquiler.
 
-### R.F.04. Alquiler activo en un cliente
+### R.F.04. Alquiler activo de un cliente
 
 **Como** administrador de la plataforma
 
@@ -191,7 +191,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 - Se debe comprobar que el administrador pueda realizar la **consulta** de un alquiler activo de un cliente registrado.
-- Se debe comprobar que en la **consulta** se muestre el dispositivo alquilado y la información necesaria para el realizar el seguimiento del alquiler.
+- Se debe comprobar que en la **consulta** se muestre el dispositivo alquilado y la información necesaria para realizar el seguimiento del alquiler.
 - Se debe comprobar que el alquiler mostrado en la **consulta** corresponde al cliente seleccionado.
 - Se debe comprobar que, si se intenta realizar la **consulta** de un cliente no registrado, el sistema informa de que el cliente no existe.
 - Si existen criterios de búsqueda del cliente se debe comprobar que su **limpiado** permita realizar una nueva consulta.
@@ -265,7 +265,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **quiero** registrar, consultar y actualizar los alquileres de los dispositivos
 
-**para** controlar que dispositivos se encuentran alquilados y durante que periodo.
+**para** controlar qué dispositivos se encuentran alquilados y durante qué periodo.
 
 **Pruebas de aceptación**
 - Se debe comprobar que el administrador pueda realizar el **registro** de un nuevo alquiler indicando el cliente, el dispositivo y el periodo correspondiente.
@@ -286,13 +286,13 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 **para** controlar la finalización de los alquileres y el estado en el que se devuelven los dispositivos.
 
 **Pruebas de aceptación**
--Se debe comprobar que el administrador pueda realizar el **registro** de una devolución asociada a un alquiler existente.
--Se debe comprobar que pueda realizar la **consulta** de una devolución registrada.
--Se debe comprobar que el sistema permita obtener un **listado** de las devoluciones realizadas.
--Se debe comprobar que el administrador pueda realizar la **modificación** de los datos permitidos de una devolución.
--Se debe comprobar que no pueda realizarse el **registro** de una segunda devolución para un alquiler que ya tenga una devolución asociada.
--Se debe comprobar que, al realizar el **registro** de la devolución, el alquiler correspondiente quede identificado como finalizado.
--Si existen filtros de búsqueda, se debe comprobar que su **limpiado** permita volver a mostrar todas las devoluciones.
+- Se debe comprobar que el administrador pueda realizar el **registro** de una devolución asociada a un alquiler existente.
+- Se debe comprobar que pueda realizar la **consulta** de una devolución registrada.
+- Se debe comprobar que el sistema permita obtener un **listado** de las devoluciones realizadas.
+- Se debe comprobar que el administrador pueda realizar la **modificación** de los datos permitidos de una devolución.
+- Se debe comprobar que no pueda realizarse el **registro** de una segunda devolución para un alquiler que ya tenga una devolución asociada.
+- Se debe comprobar que, al realizar el **registro** de la devolución, el alquiler correspondiente quede identificado como finalizado.
+- Si existen filtros de búsqueda, se debe comprobar que su **limpiado** permita volver a mostrar todas las devoluciones.
 
 ### R.F.11. Gestionar incidencias
 
@@ -342,7 +342,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 - Se debe comprobar que cada usuario tenga un identificador único.
-- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña,  teléfono , tipo de usuario y deuda (clientes).
+- Se debe comprobar que se almacenen su nombre, apellidos, correo electrónico, contraseña,  teléfono, tipo de usuario y deuda (clientes).
 - Se debe comprobar que un usuario pueda estar identificado como cliente, administrador o técnico de reacondicionamiento.
 - Se debe comprobar que la información de un usuario registrado pueda consultarse posteriormente.
 
@@ -352,7 +352,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **quiero** almacenar la información correspondiente a los modelos de dispositivos disponibles en el catálogo, incluyendo su identificador, marca, modelo, categoría, descripción y características principales, 
 
-**para** disponer de la información necesaria para describir los equipos ofrecidos por la plataforma .
+**para** disponer de la información necesaria para describir los equipos ofrecidos por la plataforma.
 
 **Prueba de aceptación**
 - Se debe comprobar que cada modelo tenga un identificador único.
@@ -364,13 +364,13 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Como** administrador de la plataforma,
 
-**quiero** almacenar la información sobre el identificador, estado, condición y disponibilidad de cada dispositivo
+**quiero** almacenar la información sobre el identificador, estado y condición de cada dispositivo
 
 **para** controlar individualmente cada unidad física ofrecida por la plataforma.
 
 **Prueba de aceptación**
 - Se debe comprobar que cada dispositivo tenga un identificador único.
-- Se debe comprobar que cada dispositivo este asociado a un modelo existente.
+- Se debe comprobar que cada dispositivo esté asociado a un modelo existente.
 - Se debe comprobar que se almacenen su condición y su estado.
 - Se debe comprobar que el estado permita conocer si el dispositivo se encuentra disponible, alquilado, en mantenimiento o dado de baja.
 - Se debe comprobar que la información almacenada permita determinar si el dispositivo puede aparecer entre los dispositivos disponibles.
@@ -393,19 +393,20 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Como** administrador de la plataforma,
 
-**quiero** almacenar la información correspondiente a los alquileres que incluya su identificador, cliente, dispositivo, fecha de inicio, fecha prevista de finalización, tarifa aplicada, precio y estado del alquiler.
+**quiero** almacenar la información correspondiente a los alquileres que incluya su identificador, cliente, dispositivo, fecha de inicio, fecha prevista de finalización, fecha de finalización real, precio aplicado, fecha de pago y estado del alquiler.
 
 **para** poder hacer un seguimiento de los alquileres gestionados por la plataforma.
 
 **Prueba de aceptación**
 - Se debe comprobar que cada alquiler tenga un identificador único.
-- Se debe comprobar que cada alquiler este asociado a un cliente registrado.
-- Se debe comprobar que cada alquiler este asociado a un dispositivo registrado.
+- Se debe comprobar que cada alquiler esté asociado a un cliente registrado.
+- Se debe comprobar que cada alquiler esté asociado a un dispositivo registrado.
 - Se debe comprobar que se almacenen la fecha de inicio y la fecha prevista de finalización.
-- Se debe comprobar que se almacenen la tarifa y el precio aplicados.
+- Se debe comprobar que se almacene el precio aplicado.
 - Se debe comprobar que pueda conocerse si el alquiler se encuentra activo o finalizado.
 - Se debe comprobar que la información almacenada permita consultar los alquileres próximos a vencer.
 - Se debe comprobar que la información almacenada permita conocer el número de alquileres realizados por un cliente en un mismo año natural.
+- Se debe comprobar que la fecha de finalización real se registre al registrarse la devolución.
 
 #### R.I.06. Información de devoluciones
 
@@ -417,7 +418,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 
 **Prueba de aceptación**
 - Se debe comprobar que cada devolución tenga un identificador único.
-- Se debe comprobar que cada devolución este asociada a un alquiler existente.
+- Se debe comprobar que cada devolución esté asociada a un alquiler existente.
 - Se debe comprobar que se almacene la fecha en la que se realizó la devolución.
 - Se debe comprobar que se registre la condición del dispositivo al ser devuelto.
 - Se debe comprobar que puedan almacenarse observaciones sobre la devolución.
@@ -439,18 +440,17 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 - Se debe comprobar que se registre el estado resultante del dispositivo.
 - Se debe comprobar que puedan consultarse posteriormente los reacondicionamientos realizados sobre un dispositivo.
 
-#### R.I.08. Información de incidencias y solicitudes
+#### R.I.08. Información de incidencias
 
 **Como** administrador de la plataforma,
 
-**quiero** conocer la información sobre las solicitudes e incidencias detectadas en los aparatos tecnológicos, incluyendo el dispositivo afectado, solicitud del cliente, la descripción del problema, fecha de apertura, fecha de cierre, estado y el alquiler durante el cual se produjo
+**quiero** conocer la información sobre las incidencias detectadas en los aparatos tecnológicos, incluyendo el dispositivo afectado, la descripción del problema, fecha de apertura, fecha de cierre, estado y el alquiler durante el cual se produjo
 
-**para** poder hacer un seguimiento de los problemas detectados en los dispositivos y conectar las revisiones técnicas con la solicitud realizada por el cliente.
+**para** poder hacer un seguimiento de los problemas detectados en los dispositivos.
 
 **Prueba de aceptación**
 - Se debe comprobar que cada incidencia tenga un identificador único.
 - Se debe comprobar que esté asociado a un dispositivo existente.
-- Se debe comprobar que la revisión o incidencia quede vinculada a la solicitud realizada por el cliente.
 - Se debe comprobar que se almacenen la descripción y fecha de apertura de la incidencia.
 - Se debe comprobar que la fecha de cierre se registre cuando la incidencia quede solucionada.
 - Se debe comprobar que pueda conocerse si la incidencia o revisión permanece abierta o ya está cerrada.
@@ -541,18 +541,19 @@ Un cliente no podrá realizar más de tres alquileres de dispositivos durante un
 >
 > Por tanto, los siguientes elementos de los requisitos **no se han incluido en el modelo conceptual** y, en consecuencia, tampoco en el modelo relacional ni en los scripts SQL:
 >
-> - **Técnico de reacondicionamiento** como tipo de usuario (R.I.01, apartado 3.2). En el modelo los usuarios son Cliente y Administrador.
+> - **Técnico de reacondicionamiento** como tipo de usuario (R.I.01, apartado 3.2). En el modelo los usuarios son Cliente y Administrador. Las funcionalidades del técnico (R.F.02, R.F.05, R.F.07 y R.F.11) se implementan sin distinguir rol.
 > - **Reacondicionamientos** (R.I.07 y R.F.12).
 > - **Tarifas** como concepto independiente (R.I.04). El precio se guarda en cada alquiler mediante el atributo `precioAplicado`.
 > - **Solicitud del cliente** asociada a una incidencia (R.I.08).
 > - **Categoría, descripción y características** del modelo de dispositivo (R.I.02). Por ello, los listados de R.F.01 y R.F.07 se filtran por **marca y modelo** en lugar de por categoría.
+> - **Precio de un dispositivo** (R.F.03): al no modelarse las tarifas, el precio solo existe como precioAplicado de cada alquiler.
 >
 > El resto de requisitos de información, requisitos funcionales y reglas de negocio (R.N.01 a R.N.05) sí están recogidos en el modelo y se implementan en el entregable 3.
 
 ### 5.1. Diagramas de clases UML
 
 ![Modelo conceptual de Alquileres VECA](foto_modelado.jpeg)
-*Diagrama de clases UML del modelo conceptual de Alquileres VECA.*
+
 
 ### 5.2. Escenarios de prueba
 
@@ -616,9 +617,9 @@ classDiagram
 
 **Regla de negocio comprobada:** RN-01 (violada).
 
-#### E3. Intento del alquiler con deuda superior a 100€ 
+#### E3. Intento de alquiler con deuda superior a 100€ 
 
-**Descripción:** La cliente Julia Menú Díaz solicita alquilar una tablet. Durante la verificación, el sistema comprueba que registra un saldo impagado de 140.00€ . Al superar el límite máximo de deuda de 100.00€, la plataforma rechaza la operación violando la regla RN-02. El contrato alquiler3 no se genera y el equipo se mantiene en estado disponible.
+**Descripción:** La cliente Julia Menú Díaz solicita alquilar una tablet. Durante la verificación, el sistema comprueba que registra un saldo impagado de 140.00€. Al superar el límite máximo de deuda de 100.00€, la plataforma rechaza la operación violando la regla RN-02. El contrato alquiler3 no se genera y el equipo se mantiene en estado disponible.
 
 **Diagrama de objetos UML (Intento de registro)**
 ```mermaid
@@ -680,41 +681,31 @@ classDiagram
 
 ```mermaid
 classDiagram
-    class jacobo["jacobo : cliente"]{
-        nombre = Jacobo
-        apellidos = Rico Muela
-        email = jricomuela@mail.com
+    class mario["mario : cliente"]{
+        nombre = Mario
+        apellidos = Vaquerizo Caro
+        email = mvaquerizate@gmail.com
     }
-    class dispositivo4["dispositivo4 : dispositivo"]{
-        condicion = Deficiente
-        estado = enMantenimiento
-    }
-    class alquiler10["alquiler10 : alquiler"]{
-        fechaInicio = 2026-10-02
-        fechaPrevistaFin = 2026-11-02
-        fechaFin = 2026-11-02
+    class alquiler6["alquiler6 : alquiler"]{
+        fechaInicio = 2026-02-24
         estado = finalizado
     }
-    class devolucion1["devolucion1 : devolución"]{
-        fechaDevolucion = 2026-11-02
-        condicion = Deficiente
+    class alquiler7["alquiler7 : alquiler"]{
+        fechaInicio = 2026-05-18
+        estado = finalizado
     }
-    class incidencia1["incidencia1 : incidencia"]{
-        descripcionProblema = Puerto USB roto
-        fechaApertura = 2026-11-02
-        fechaCierre = NULL
-        estado = abierta
+    class alquiler8["alquiler8 : alquiler"]{
+        fechaInicio = 2026-09-03
+        estado = finalizado
     }
-    jacobo --> alquiler10 : realiza
-    dispositivo4 --> alquiler10 : es objeto de
-    alquiler10 --> devolucion1 : tiene
-    incidencia1 --> alquiler10 : ocurre en
-    dispositivo4 --> incidencia1 : tiene
+    mario --> alquiler6 : realiza
+    mario --> alquiler7 : realiza
+    mario --> alquiler8 : realiza
 ```
 
 **Resultado esperado:** Error "Operación rechazada: se ha alcanzado el límite de 3 alquileres en el año natural 2026."
 
-**Regla de negocio comprobada:** RN-05
+**Regla de negocio comprobada:** RN-05 (violada).
 
 #### E6. Devolución con registro de incidencia técnica
 
@@ -764,33 +755,35 @@ classDiagram
 
 - Matriz de trazabilidad entre los elementos del modelo conceptual y los requisitos.
 
-| | Usuario/Cliente/Administrador | realiza  | Restricción (cliente)  | Dispositivo  | es objeto de  | Restricción (dispositivo) | ModeloDispositivo | Alquiler | Devolución | Incidencia | tiene | ocurre en |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
-| R.I.01  | X | | | | | | | | | | | |
-| R.I.02  | | | | | | | X | | | | | | 
-| R.I.03  | | | | X | | | X | | | | | |
-| R.I.04  | | | | | | | X | X | | | | |
-| R.I.05  | X | X | | X | X | | | X | | | | | 
-| R.I.06  | | | | | | | | X | X | | | |
-| R.I.07  | | | | X | | | | | | X | X | |
-| R.I.08  | | | | X | | | | | | X | X | X |
-| R.F.01  | | | | X | | X (`estado='disponible`) | X | | | | | |
-| R.F.02  | | | | X | X | | | X | X | | | |
-| R.F.03  | | | | X | X | X (`estado`) | X | X | | | | |
-| R.F.04  | X | X | | X | X | | | X | | | | |
-| R.F.05  | | | | X | | | | | | X | X | |
-| R.F.06  | X | X | | X | X | | | X | | | | |
-| R.F.07  | | | | X | X | | X | X | | | | |
-| R.F.08  | | | | X | | | X | | | | | |
-| R.F.09  | X | X | | X | X | | | X | | | | |
-| R.F.10  | | | | X | | | | X | X | | | |
-| R.F.11  | | | | X | | | | X | | X | X | X |
-| R.F.12  | | | | X | | | | | | X | X | |
-| R.N.01  | | | | X | X | X (`estado`) | | X | | | | |
-| R.N.02  | X | X | X (`deuda <= 100€`)| | | | | X | | | | |
-| R.N.03  | X | X | X (`máx 1 activo`) | | | | | X | | | | |
-| R.N.04  | | | | X | | X (`estado = enMantenimiento`) | | | | X | X | |
-| R.N.05  | X | X | X (`máx 3/año`) | | | | | X | | | | |
+| | Usuario/Cliente/Administrador | realiza | Restricción (cliente) | Dispositivo | es objeto de | Restricción (dispositivo) | ModeloDispositivo | Alquiler | Devolución | Incidencia | tiene | ocurre en | No modelado |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| R.I.01 | X | | | | | | | | | | | | |
+| R.I.02 | | | | | | | X | | | | | | |
+| R.I.03 | | | | X | | | X | | | | | | |
+| R.I.04 | | | | | | | | | | | | | X |
+| R.I.05 | X | X | | X | X | | | X | | | | | |
+| R.I.06 | | | | | | | | X | X | | | | |
+| R.I.07 | | | | | | | | | | | | | X |
+| R.I.08 | | | | X | | | | | | X | X | X | |
+| R.F.01 | | | | X | | X (`estado='disponible'`) | X | | | | | | |
+| R.F.02 | | | | X | X | | | X | X | | | | |
+| R.F.03 | | | | X | X | X (`estado`) | X | X | | | | | X |
+| R.F.04 | X | X | | X | X | | | X | | | | | |
+| R.F.05 | | | | X | | | | | | X | X | | |
+| R.F.06 | X | X | | X | X | | | X | | | | | |
+| R.F.07 | | | | X | X | | X | X | | | | | |
+| R.F.08 | | | | X | | | X | | | | | | |
+| R.F.09 | X | X | | X | X | | | X | | | | | |
+| R.F.10 | | | | X | | | | X | X | | | | |
+| R.F.11 | | | | X | | | | X | | X | X | X | |
+| R.F.12 | | | | | | | | | | | | | X |
+| R.N.01 | | | | X | X | X (`estado`) | | X | | | | | |
+| R.N.02 | X | X | X (`deuda <= 100€`) | | | | | X | | | | | |
+| R.N.03 | X | X | X (`máx 1 activo`) | | | | | X | | | | | |
+| R.N.04 | | | | X | | X (`estado = enMantenimiento`) | | | | X | X | | |
+| R.N.05 | X | X | X (`máx 3/año`) | | | | | X | | | | | |
+
+`No modelado`: elementos recogidos en los requisitos pero fuera del modelo conceptual (nota del apartado 5).
 
 -- fin entregable 2 --
 
@@ -855,11 +848,12 @@ Incidencias(incidenciaId, dispositivoId, alquilerId, descripcionProblema,
 - **realiza** (Cliente 1 — * Alquiler) → clave ajena `clienteId` en Alquileres.
 - **es objeto de** (Dispositivo 1 — * Alquiler) → clave ajena `dispositivoId` en Alquileres.
 - **tiene** (Dispositivo 1 — * Incidencia) → clave ajena `dispositivoId` en Incidencias (obligatoria).
-- **ocurre en** (Alquiler 0..1 — * Incidencia) → clave ajena `alquilerId` en Incidencias (opcional, admite nulo).
+- **ocurre en** (Alquiler 0..1 — * Incidencia) → clave ajena `alquilerId` en Incidencias (opcional, admite nulo). Incidencias.alquilerId se declara con `ON DELETE SET NULL`.
 - **Composición ModeloDispositivo ◆— Dispositivo** → clave ajena `modeloDispositivoId` en Dispositivos con `ON DELETE CASCADE`: si se borra el modelo, se borran sus dispositivos.
 - **Composición Alquiler ◆— 0..1 Devolución** → clave ajena `alquilerId` en Devoluciones declarada como clave alternativa (`UNIQUE`), para que cada alquiler tenga como máximo una devolución, y `ON DELETE CASCADE`.
 - Los **enumerados** se implementan como dominios de los atributos (`ENUM`).
 - Las **notas con las reglas de negocio** RN-01 a RN-05 no se pueden expresar en el modelo relacional y se implementan con triggers (ver apartado 8 y `4.scripts_triggers.sql`).
+- El «tipo de usuario» de R.I.01 no es un atributo de Usuarios: se deduce de la subclase (Clientes o Administradores) a la que pertenece el usuario.
 
 **Justificación de la 3FN**
 
@@ -892,7 +886,7 @@ Motivos:
 
 ## 8. Matriz de trazabilidad MC/SQL
 
-#### 8.1. Tablas y restricciones declarativas
+### 8.1. Tablas y restricciones declarativas
 
 Restricciones declarativas definidas en el `CREATE TABLE` (`1.scripts_tablas_restricciones.sql`) frente a los elementos del modelo conceptual.
 
@@ -925,7 +919,7 @@ Restricciones declarativas definidas en el `CREATE TABLE` (`1.scripts_tablas_res
 | CONST fk_incidencias_alquiler (ON DELETE SET NULL) | | | | | | | X | | X | | | | X | | | |
 | CONST chk_incidencias_fechas / chk_incidencias_estado + ENUM estado | | | | | | | | | X | | | | | | | X |
 
-#### 8.2. Reglas de negocio y restricciones implementadas con triggers
+### 8.2. Reglas de negocio y restricciones implementadas con triggers
 
 Triggers de `4.scripts_triggers.sql` frente a las reglas de negocio y las restricciones del modelo conceptual.
 
@@ -943,7 +937,7 @@ Triggers de `4.scripts_triggers.sql` frente a las reglas de negocio y las restri
 | TRIG tIncidenciaAbreMantenimiento / tIncidenciaCierraMantenimiento | | | | X | | | X | | | X |
 | TRIG tDisjuntaClientes / tDisjuntaAdministradores | | | | | | X | | | | |
 
-#### 8.3. Requisitos funcionales y rutinas SQL
+### 8.3. Requisitos funcionales y rutinas SQL
 
 | Requisito | Rutina SQL (script) |
 |:---|:---|

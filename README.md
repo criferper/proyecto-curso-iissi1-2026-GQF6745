@@ -583,7 +583,7 @@ classDiagram
         deuda = 0.00
     }
     class dispositivo1["dispositivo1 : dispositivo"]{
-        condición = excelente
+        condicion = excelente
         estado = alquilado
     }
     class alquiler1["alquiler1 : alquiler"]{
@@ -601,13 +601,13 @@ classDiagram
 
 #### E2. Alquileres con fechas solapadas
 
-**Descripción:** El dispositivo1 tiene el contrato alquiler1 en estado activo para el periodo 01-11-2026 al 01-12-2026. se intenta registrar un segundo alquiler (alquiler2) sobre esa misma unidad física para el tramo del 15-11-2026 al 15-12-2026. El sistema detecta una superposición de fechas y bloquea la solicitud en aplicación de la regla RN-01. El objeto alquiler2 no llega a crearse.
+**Descripción:** El dispositivo1 tiene el contrato alquiler1 en estado activo para el periodo 01-11-2026 al 01-12-2026. Se intenta registrar un segundo alquiler (alquiler2) sobre esa misma unidad física para el tramo del 15-11-2026 al 15-12-2026. El sistema detecta una superposición de fechas y bloquea la solicitud en aplicación de la regla RN-01. El objeto alquiler2 no llega a crearse.
 
 **Diagrama de objetos UML**
 ```mermaid
 classDiagram
     class dispositivo1["dispositivo1 : dispositivo"]{
-        condición = excelente
+        condicion = excelente
         estado = alquilado
         }
     class alquiler1["alquiler1 : alquiler"]{
@@ -623,9 +623,9 @@ classDiagram
 
 **Resultado esperado:** Mensaje de error 'Transacción denegada: el dispositivo ya se encuentra alquilado en el periodo seleccionado.'
 
-**Regla de negocio comprobada:** RN-01(violada).
+**Regla de negocio comprobada:** RN-01 (violada).
 
-#### E.3 Intento del alquiler con deuda superior a 100€ 
+#### E3. Intento del alquiler con deuda superior a 100€ 
 
 **Descripción:** La cliente Julia Menú Díaz solicita alquilar una tablet. Durante la verificación, el sistema comprueba que registra un saldo impagado de 140.00€ . Al superar el límite máximo de deuda de 100.00€, la plataforma rechaza la operación violando la regla RN-02. El contrato alquiler3 no se genera y el equipo se mantiene en estado disponible.
 
@@ -650,7 +650,7 @@ classDiagram
 
 #### E4. Intento de segundo alquiler simultáneo
 
-**Descripción:** La cliente Irene Gómez Mayor mantiene actualmente el alquiler4 en estado activo asociado a una tablet Apple. Sin concluir dicho periodo, trata de realizar la reserva paralela de un ordenador portátil HP que se encuentra en estado disponible. El sistema rechaza la transacción en cumplimiento de la regla RN-03. El segundo objeto (alquiler5), no llega a crearse.
+**Descripción:** La cliente Irene Gómez Mayor mantiene actualmente el alquiler4 en estado activo asociado a una tablet Apple. Sin concluir dicho periodo, trata de realizar la reserva paralela de un ordenador portátil HP que se encuentra en estado disponible. El sistema rechaza la transacción en cumplimiento de la regla RN-03. El segundo objeto (alquiler5) no llega a crearse.
 
 **Diagrama de objetos UML**
 ```mermaid
@@ -670,7 +670,7 @@ classDiagram
         estado = disponible
     }
     class dispositivo5["dispositivo5 : dispositivo"]{
-        condicion = Bueno
+        condicion = bueno
         estado = alquilado
     }
     irene --> alquiler4 : realiza
@@ -723,7 +723,7 @@ classDiagram
 
 **Resultado esperado:** Error "Operación rechazada: se ha alcanzado el límite de 3 alquileres en el año natural 2026."
 
-**Regla de negocio comprobada:**RN-05 (violada).
+**Regla de negocio comprobada:** RN-05
 
 #### E6. Devolución con registro de incidencia técnica
 
@@ -765,7 +765,7 @@ classDiagram
     dispositivo4 --> incidencia1 : tiene  
 ```
 
-**Regla de negocio comprobada:** RN-04 (satisfecha).
+**Regla de negocio comprobada:** RN-04 (aplicada: con la incidencia abierta el dispositivo pasa a enMantenimiento y no podrá alquilarse hasta su cierre).
     
 
 
@@ -899,7 +899,7 @@ Motivos:
 
 **Restricción disjunta:** como un mismo `usuarioId` podría insertarse en Clientes y en Administradores, la disyunción se garantiza con los triggers `tDisjuntaClientes` y `tDisjuntaAdministradores`, que impiden que un usuario pertenezca a las dos subclases.
 
-### 8. Matriz de trazabilidad MC/SQL
+## 8. Matriz de trazabilidad MC/SQL
 
 #### 8.1. Tablas y restricciones declarativas
 

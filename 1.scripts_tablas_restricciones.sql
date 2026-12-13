@@ -1,6 +1,5 @@
 -- ALQUILERES VECA - IISSI-1 - Entregable 3
 -- 1. Script de creación de tablas y restricciones (MariaDB)
--- ==============================================================
 -- Orden de ejecución de los scripts:
 --   1.scripts_tablas_restricciones.sql
 --   2.scripts_funciones_procedimientos.sql
@@ -39,7 +38,7 @@ CREATE TABLE Usuarios (
     email       VARCHAR(100) NOT NULL,
     contraseña  VARCHAR(255) NOT NULL,
     telefono    VARCHAR(15)  NOT NULL,
-    CONSTRAINT uq_usuarios_email UNIQUE (email),                         -- AK
+    CONSTRAINT uq_usuarios_email UNIQUE (email),                         
     CONSTRAINT chk_usuarios_email CHECK (email LIKE '%_@_%._%'),
     CONSTRAINT chk_usuarios_contraseña CHECK (CHAR_LENGTH(contraseña) >= 8),
     CONSTRAINT chk_usuarios_telefono CHECK (telefono REGEXP '^[+]?[0-9]{9,14}$')
@@ -47,7 +46,7 @@ CREATE TABLE Usuarios (
 
 -- Cliente (subclase de Usuario)
 CREATE TABLE Clientes (
-    usuarioId INT PRIMARY KEY,                                           -- PK y FK
+    usuarioId INT PRIMARY KEY,                                           
     deuda     DECIMAL(8,2) NOT NULL DEFAULT 0.00,
     CONSTRAINT fk_clientes_usuario FOREIGN KEY (usuarioId)
         REFERENCES Usuarios(usuarioId) ON DELETE CASCADE ON UPDATE CASCADE,
@@ -56,12 +55,12 @@ CREATE TABLE Clientes (
 
 -- Administrador (subclase de Usuario)
 CREATE TABLE Administradores (
-    usuarioId INT PRIMARY KEY,                                           -- PK y FK
+    usuarioId INT PRIMARY KEY,                                           
     CONSTRAINT fk_administradores_usuario FOREIGN KEY (usuarioId)
         REFERENCES Usuarios(usuarioId) ON DELETE CASCADE ON UPDATE CASCADE
 );
 
--- ---------------------------------------------------------------------
+-- -----------------------------------------------------
 -- CATÁLOGO: modelos y dispositivos
 -- ---------------------------------------------------------------------
 
@@ -70,7 +69,7 @@ CREATE TABLE ModelosDispositivo (
     modeloDispositivoId INT PRIMARY KEY AUTO_INCREMENT,
     marca  VARCHAR(50)  NOT NULL,
     nombre VARCHAR(100) NOT NULL,
-    CONSTRAINT uq_modelos_marca_nombre UNIQUE (marca, nombre)            -- AK
+    CONSTRAINT uq_modelos_marca_nombre UNIQUE (marca, nombre)            
 );
 
 -- Dispositivo (R.I.03)
@@ -80,7 +79,7 @@ CREATE TABLE Dispositivos (
     modeloDispositivoId INT NOT NULL,
     condicion           ENUM('excelente','bueno','aceptable','defectuoso') NOT NULL,
     estado              ENUM('disponible','alquilado','enMantenimiento','baja')
-                        NOT NULL DEFAULT 'disponible',                    -- EstadoDispositivo
+                        NOT NULL DEFAULT 'disponible',                   
     -- Composición ModeloDispositivo <>-- * Dispositivo:
     -- si se borra el modelo, se borran sus dispositivos
     CONSTRAINT fk_dispositivos_modelo FOREIGN KEY (modeloDispositivoId)
@@ -96,14 +95,14 @@ CREATE TABLE Dispositivos (
 -- fechaFin [0..1]: fecha real de fin. Se rellena al registrar la devolución (trigger).
 CREATE TABLE Alquileres (
     alquilerId       INT PRIMARY KEY AUTO_INCREMENT,
-    clienteId        INT NOT NULL,                                       -- asociación "realiza"
-    dispositivoId    INT NOT NULL,                                       -- asociacion "es  objeto de"
+    clienteId        INT NOT NULL,                                       
+    dispositivoId    INT NOT NULL,                                      
     fechaInicio      DATE NOT NULL,
     fechaPrevistaFin DATE NOT NULL,
     precioAplicado   DECIMAL(8,2) NOT NULL,
-    fechaFin         DATE,                                               -- [0..1]
-    fechaPago        DATE,                                               -- [0..1]
-    estado           ENUM('activo','finalizado') NOT NULL DEFAULT 'activo', -- EstadoAlquiler
+    fechaFin         DATE,                                               
+    fechaPago        DATE,                                              
+    estado           ENUM('activo','finalizado') NOT NULL DEFAULT 'activo', 
     -- Se conserva el histórico: no se puede borrar un cliente o un dispositivo con alquileres
     CONSTRAINT fk_alquileres_cliente FOREIGN KEY (clienteId)
         REFERENCES Clientes(usuarioId) ON DELETE RESTRICT ON UPDATE CASCADE,
@@ -124,12 +123,12 @@ CREATE TABLE Devoluciones (
     alquilerId      INT NOT NULL,
     fechaDevolucion DATE NOT NULL,
     condicion       ENUM('excelente','bueno','aceptable','defectuoso') NOT NULL,
-    observaciones   TEXT,                                                -- [0..1]
+    observaciones   TEXT,                                                
     -- Composición: si se borra el alquiler, se borra su devolución
     CONSTRAINT fk_devoluciones_alquiler FOREIGN KEY (alquilerId)
         REFERENCES Alquileres(alquilerId) ON DELETE CASCADE ON UPDATE CASCADE,
     -- Multiplicidad 0..1: como máximo una devolución por alquiler
-    CONSTRAINT uq_devoluciones_alquiler UNIQUE (alquilerId)              -- AK
+    CONSTRAINT uq_devoluciones_alquiler UNIQUE (alquilerId)              
 );
 
 -- ---------------------------------------------------
@@ -139,11 +138,11 @@ CREATE TABLE Devoluciones (
 -- Incidencia (R.I.08)
 CREATE TABLE Incidencias (
     incidenciaId        INT PRIMARY KEY AUTO_INCREMENT,
-    dispositivoId       INT NOT NULL,                                    -- asociación "tiene"
-    alquilerId          INT,                                             -- asociación "ocurre en" (0..1)
+    dispositivoId       INT NOT NULL,                                    
+    alquilerId          INT,                                             
     descripcionProblema TEXT NOT NULL,
     fechaApertura       DATE NOT NULL,
-    fechaCierre         DATE,                                            -- nula mientras está abierta
+    fechaCierre         DATE,                                            
     estado              ENUM('abierta','cerrada') NOT NULL DEFAULT 'abierta', -- EstadoIncidencia
     CONSTRAINT fk_incidencias_dispositivo FOREIGN KEY (dispositivoId)
         REFERENCES Dispositivos(dispositivoId) ON DELETE CASCADE ON UPDATE CASCADE,

@@ -55,16 +55,14 @@ Como respuesta a esta situación, proponemos una plataforma de alquiler temporal
 <p align="center">
   <img src="veca_fachada.png" alt="Fachada de la tienda de Alquileres VECA" width="800">
   <br>
-  <em>Figura 2. Tienda física de VECA, punto de recogida y devolución de los dispositivos (ilustración de elaboración propia).</em>
-</p>
+
 
 Los principales destinatarios de este servicio serán estudiantes de Formación Profesional, estudiantes universitarios y jóvenes que se encuentren en el principio de su etapa laboral y que tengan este problema. No obstante, la plataforma cubre otras muchas necesidades, como cuando falla tu ordenador y necesitas sustituirlo inmediatamente. El sistema también será utilizado por el personal de la empresa, los encargados del catálogo de equipos, su disponibilidad, tramitar los alquileres y devoluciones...
 
 <p align="center">
   <img src="veca_equipo.png" alt="Equipo de VECA trabajando" width="800">
   <br>
-  <em>Figura 3. Personal de VECA: almacén de dispositivos, revisión de los equipos devueltos y gestión de los alquileres (ilustración de elaboración propia).</em>
-</p>
+
 
 Con este proyecto ofrecemos una solución que proporcione accesibilidad, flexibilidad y sostenibilidad, dando la oportunidad a distintos usuarios de poder acceder a tecnologías sin tener que comprar nuevos equipos electrónicos. También buscamos aportar un modelo de consumo más responsable con la reutilización de estos dispositivos, dando lugar a una economía circular. De esta forma, la plataforma no solo quiere responder a la necesidad económica, sino también contribuir a disminuir el impacto ambiental asociado al mundo de la tecnología.
 
@@ -78,8 +76,7 @@ Con este proyecto ofrecemos una solución que proporcione accesibilidad, flexibi
 <p align="center">
   <img src="veca_ciclo.png" alt="Ciclo de reutilización de un dispositivo" width="800">
   <br>
-  <em>Figura 4. Ciclo de reutilización de un dispositivo en VECA, base de la economía circular del proyecto (elaboración propia).</em>
-</p>
+
 
 ## 3. Visión general del sistema
 
@@ -150,7 +147,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 <p align="center">
   <img src="veca_catalogo.png" alt="Prototipo de la pantalla del catálogo de dispositivos disponibles" width="800">
   <br>
-  <em>Figura 5. Prototipo de la pantalla de R.F.01: listado de dispositivos disponibles con filtros y opción de limpiarlos (elaboración propia).</em>
+  <em> Prototipo de la pantalla de R.F.01: listado de dispositivos disponibles con filtros y opción de limpiarlos.</em>
 </p>
 
 ### R.F.02 Historial de alquileres de un dispositivo
@@ -557,7 +554,7 @@ Un cliente no podrá realizar más de tres alquileres de dispositivos durante un
 <p align="center">
   <img src="modelo_veca.jpeg" alt="Modelo conceptual de Alquileres VECA" width="1000">
   <br>
-  <em>Figura 6. Diagrama de clases UML del modelo conceptual de Alquileres VECA (elaboración propia).</em>
+  <em>Figura 6. Diagrama de clases UML del modelo conceptual de Alquileres VECA.</em>
 </p>
 
 ### 5.2. Escenarios de prueba

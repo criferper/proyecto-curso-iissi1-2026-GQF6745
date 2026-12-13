@@ -1,28 +1,11 @@
--- ALQUILERES VECA - Entregable 3
--- 4. Script de creación de triggers 
--- =============================
--- Los triggers implementan:
---   a) las reglas de negocio R.N.01 - R.N.05
---   b) restricciones del modelo conceptual que no se pueden expresar con
---      restricciones declarativas (CHECK, UNIQUE, FK...)
---   c) el mantenimiento automático de Dispositivos.estado y de
---      Alquileres.estado / fechaFin
--- Si una regla no se cumple, se aborta la operación con SIGNAL SQLSTATE '45000'.
--- ==============================
 SET NAMES utf8mb4;
 USE alquileresVeca;
 
 DELIMITER //
 
--- ==========================================
--- a) REGLAS DE NEGOCIO
--- =========================================================
-
--- -------
 -- R.N.01 No puede haber dos alquileres del mismo dispositivo al mismo tiempo.
 -- Periodo de un alquiler: desde fechaInicio hasta fechaFin (si ya se ha
 -- devuelto) o hasta fechaPrevistaFin (si sigue activo).
--- --------
 CREATE OR REPLACE TRIGGER tRN01_SolapamientoInsert
 BEFORE INSERT ON Alquileres
 FOR EACH ROW
@@ -102,8 +85,7 @@ BEGIN
 END //
 
 -- -------------------------------------
--- R.N.04 No se puede alquilar un dispositivo que tiene una incidencia
--- que no está cerrada. Tampoco uno dado de baja.
+-- R.N.04 No se puede alquilar un dispositivo que tiene una incidencia que no está cerrada. Tampoco uno dado de baja.
 -- --------------------------------------
 CREATE OR REPLACE TRIGGER tRN04_DispositivoConIncidencia
 BEFORE INSERT ON Alquileres
@@ -120,8 +102,7 @@ BEGIN
 END //
 
 -- ---------------------------------------------------------------------
--- R.N.05 No se pueden hacer más de tres alquileres durante un año natural
--- (se cuentan por el año de la fecha de inicio).
+-- R.N.05 No se pueden hacer más de tres alquileres durante un año natural.
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE TRIGGER tRN05_MaxTresAlquileresAnioInsert
 BEFORE INSERT ON Alquileres
@@ -144,9 +125,7 @@ BEGIN
     END IF;
 END //
 
--- ==========================================
--- b) y c) RESTRICCIONES DEL MODELO Y ESTADOS AUTOMÁTICOS
--- ==========================================
+-- ---------------------------------------------------------------------
 -- Alquileres: al crear un alquiler activo, el dispositivo pasa a 'alquilado'.
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE TRIGGER tAlquilerActualizaDispositivo
@@ -159,8 +138,7 @@ BEGIN
 END //
 
 -- -----------------------------------------------------------------
--- Devoluciones: solo se puede devolver un alquiler activo y la fecha de
--- devolución no puede ser anterior al inicio del alquiler.
+-- Devoluciones: solo se puede devolver un alquiler activo y la fecha de devolución no puede ser anterior al inicio del alquiler.
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE TRIGGER tDevolucionValida
 BEFORE INSERT ON Devoluciones
@@ -206,8 +184,7 @@ BEGIN
 END //
 
 -- ---------------------------------------------------------------------
--- Incidencias: si ocurre en un alquiler, tiene que ser un alquiler del
--- mismo dispositivo y no puede ser anterior a su inicio.
+-- Incidencias: si ocurre en un alquiler, tiene que ser un alquiler del mismo dispositivo y no puede ser anterior a su inicio.
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE TRIGGER tIncidenciaInsert
 BEFORE INSERT ON Incidencias
@@ -263,8 +240,7 @@ BEGIN
 END //
 
 -- ---------------------------------------------------------------------
--- Jerarquía de usuarios {incompleta, disjunta}: un usuario no puede ser
--- cliente y administrador a la vez (sí puede no ser ninguno: incompletaa).
+-- Jerarquía de usuarios {incompleta, disjunta}: un usuario no puede ser liente y administrador a la vez (puede no ser ninguno: incompletaa).
 -- -----------------------------------------------------------------
 CREATE OR REPLACE TRIGGER tDisjuntaClientes
 BEFORE INSERT ON Clientes

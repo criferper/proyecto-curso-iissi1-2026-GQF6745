@@ -22,13 +22,7 @@ JOIN ModelosDispositivo M ON M.modeloDispositivoId = D.modeloDispositivoId;
 
 DELIMITER //
 
--- =====================================================================
--- LISTADOS Y CONSULTAS (requisitos funcionales R.F.01 - R.F.07)
--- En los filtros opcionales, pasar NULL equivale a "limpiar" el filtro.
--- ============================================
-
--- R.F.01 Dispositivos disponibles, con filtros opcionales de marca y modelo
--- (los alquilados, en mantenimiento o de baja no aparecen)
+-- R.F.01 Dispositivos disponibles, con filtros opcionales de marca y modelo (los alquilados, en mantenimiento o de baja no aparecen)
 CREATE OR REPLACE PROCEDURE pListarDispositivosDisponibles(pMarca VARCHAR(50), pModelo VARCHAR(100))
 BEGIN
     SELECT dispositivoId, marca, modelo, condicion
@@ -61,8 +55,7 @@ BEGIN
     ORDER BY A.fechaInicio;
 END //
 
--- R.F.03 Información de un dispositivo: modelo, condición, estado,
--- disponibilidad y precio aplicado en su último alquiler.
+-- R.F.03 Información de un dispositivo: modelo, condición, estado, disponibilidad y precio aplicado en su último alquiler.
 -- Si un dato no tiene información, se muestra 'No especificado'.
 CREATE OR REPLACE PROCEDURE pInformacionDispositivo(pDispositivoId INT)
 BEGIN
@@ -118,8 +111,7 @@ BEGIN
     ORDER BY I.fechaApertura;
 END //
 
--- R.F.06 Alquileres activos próximos a vencer en un intervalo de fechas.
--- Si no se indica intervalo, se usan los próximos 7 días.
+-- R.F.06 Alquileres activos próximos a vencer en un intervalo de fechas. Si no se indica intervalo, se usan los próximos 7 días.
 CREATE OR REPLACE PROCEDURE pAlquileresProximosVencer(pDesde DATE, pHasta DATE)
 BEGIN
     IF pDesde IS NULL THEN SET pDesde = CURDATE(); END IF;
@@ -142,8 +134,7 @@ BEGIN
     ORDER BY A.fechaPrevistaFin;
 END //
 
--- R.F.07 Dispositivos con mayor ciclo de reutilización (de más a menos alquileres),
--- con filtro opcional de marca
+-- R.F.07 Dispositivos con mayor ciclo de reutilización (de más a menos alquileres), con filtro opcional de marca
 CREATE OR REPLACE PROCEDURE pDispositivosMasReutilizados(pMarca VARCHAR(50))
 BEGIN
     SELECT dispositivoId, marca, modelo, condicion, estado, numAlquileres
@@ -152,12 +143,9 @@ BEGIN
     ORDER BY numAlquileres DESC, dispositivoId;
 END //
 
--- =================
--- CURSORES
--- ==================
 
--- Cursor 1 (apoya R.F.06): genera un aviso por cada alquiler activo que
--- vence en los próximos pDias días, para contactar con el cliente.
+
+-- Cursor 1 (apoya R.F.06): genera un aviso por cada alquiler activo que vence en los próximos pDias días, para contactar con el cliente.
 CREATE OR REPLACE PROCEDURE pAvisosVencimiento(pDias INT)
 BEGIN
     DECLARE fin BOOLEAN DEFAULT FALSE;
@@ -198,8 +186,7 @@ BEGIN
     DROP TEMPORARY TABLE tmpAvisos;
 END //
 
--- Cursor 2 (apoya R.F.07): recorre los dispositivos que no están
--- de baja y recomienda una acción según su condición y su ciclo de reutilización.
+-- Cursor 2 (apoya R.F.07): recorre los dispositivos que no están de baja y recomienda una acción según su condición y su ciclo de reutilización.
 CREATE OR REPLACE PROCEDURE pInformeRenovacionDispositivos(pUmbralAlquileres INT)
 BEGIN
     DECLARE fin BOOLEAN DEFAULT FALSE;
@@ -248,16 +235,3 @@ END //
 
 DELIMITER ;
 
--- ==========================
--- EJEMPLOS DE USO 
--- =======================
--- CALL pListarDispositivosDisponibles(NULL, NULL);          -- R.F.01 sin filtros
--- CALL pListarDispositivosDisponibles('Lenovo', NULL);    -- R.F.01 filtrando por marca
--- CALL pHistorialAlquileresDispositivo(1);                  -- R.F.02
--- CALL pInformacionDispositivo(1);                          -- R.F.03
--- CALL pAlquilerActivoCliente(1);                           -- R.F.04
--- CALL pIncidenciasAbiertas(NULL);                          -- R.F.05
--- CALL pAlquileresProximosVencer('2026-12-01', '2026-12-31'); -- R.F.06
--- CALL pDispositivosMasReutilizados(NULL);                  -- R.F.07
--- CALL pAvisosVencimiento(30);                              -- Cursor 1
--- CALL pInformeRenovacionDispositivos(3);                   -- Cursor 2

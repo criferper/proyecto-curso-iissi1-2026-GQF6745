@@ -1,4 +1,4 @@
--- ALQUILERES VECA - IISSI-1 - Entregable 3
+-- ALQUILERES VECA - Entregable 3
 -- 4. Script de creación de triggers 
 -- ==========================================================
 -- Los triggers implementan:
@@ -8,7 +8,7 @@
 --   c) el mantenimiento automático de Dispositivos.estado y de
 --      Alquileres.estado / fechaFin
 -- Si una regla no se cumple, se aborta la operación con SIGNAL SQLSTATE '45000'.
--- =====================================================================
+-- ==============================
 SET NAMES utf8mb4;
 USE alquileresVeca;
 
@@ -18,11 +18,11 @@ DELIMITER //
 -- a) REGLAS DE NEGOCIO
 -- =========================================================
 
--- ---------------------------------------------------------------------
+-- -------
 -- R.N.01 No puede haber dos alquileres del mismo dispositivo al mismo tiempo.
 -- Periodo de un alquiler: desde fechaInicio hasta fechaFin (si ya se ha
 -- devuelto) o hasta fechaPrevistaFin (si sigue activo).
--- ---------------------------------------------------------------------
+-- --------
 CREATE OR REPLACE TRIGGER tRN01_SolapamientoInsert
 BEFORE INSERT ON Alquileres
 FOR EACH ROW
@@ -71,9 +71,9 @@ BEGIN
     END IF;
 END //
 
--- ---------------------------------------------------------------------
+-- ---------------------------
 -- R.N.03 Un cliente solo puede tener un alquiler activo al mismo tiempo.
--- ---------------------------------------------------------------------
+-- -------------------------
 CREATE OR REPLACE TRIGGER tRN03_UnAlquilerActivoInsert
 BEFORE INSERT ON Alquileres
 FOR EACH ROW
@@ -101,10 +101,10 @@ BEGIN
     END IF;
 END //
 
--- ---------------------------------------------------------------------
+-- -------------------------------------
 -- R.N.04 No se puede alquilar un dispositivo que tiene una incidencia
 -- que no está cerrada. Tampoco uno dado de baja.
--- ---------------------------------------------------------------------
+-- --------------------------------------
 CREATE OR REPLACE TRIGGER tRN04_DispositivoConIncidencia
 BEFORE INSERT ON Alquileres
 FOR EACH ROW
@@ -144,11 +144,9 @@ BEGIN
     END IF;
 END //
 
--- =====================================================================
+-- ==========================================
 -- b) y c) RESTRICCIONES DEL MODELO Y ESTADOS AUTOMÁTICOS
--- =====================================================================
-
--- ---------------------------------------------------------------------
+-- ==========================================
 -- Alquileres: al crear un alquiler activo, el dispositivo pasa a 'alquilado'.
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE TRIGGER tAlquilerActualizaDispositivo

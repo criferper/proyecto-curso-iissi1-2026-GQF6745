@@ -669,7 +669,12 @@ classDiagram
         condicion = bueno
         estado = disponible
     }
+    class dispositivo5["dispositivo5 : dispositivo"]{
+        condicion = Bueno
+        estado = alquilado
+    }
     irene --> alquiler4 : realiza
+    dispositivo5 --> alquiler4 : es objeto de
 ```
 
 **Resultado esperado:** Mensaje de error "Operación no permitida: la clienta ya dispone de un alquiler activo en curso."
@@ -684,27 +689,36 @@ classDiagram
 
 ```mermaid
 classDiagram
-    class mario["mario : cliente"]{
-        nombre = Mario
-        apellidos = Vaquerizo Caro
-        email = mvaquerizate@gmail.com
+    class jacobo["jacobo : cliente"]{
+        nombre = Jacobo
+        apellidos = Rico Muela
+        email = jricomuela@mail.com
     }
-    class alquiler6["alquiler6 : alquiler"]{
-        fechaInicio = 2026-02-24
+    class dispositivo4["dispositivo4 : dispositivo"]{
+        condicion = Deficiente
+        estado = enMantenimiento
+    }
+    class alquiler10["alquiler10 : alquiler"]{
+        fechaInicio = 2026-10-02
+        fechaPrevistaFin = 2026-11-02
+        fechaFin = 2026-11-02
         estado = finalizado
     }
-    class alquiler7["alquiler7 : alquiler"]{
-        fechaInicio = 2026-05-18
-        estado = finalizado
+    class devolucion1["devolucion1 : devolución"]{
+        fechaDevolucion = 2026-11-02
+        condicion = Deficiente
     }
-    class alquiler8["alquiler8 : alquiler"]{
-        fechaInicio = 2026-09-03
-        estado = finalizado
+    class incidencia1["incidencia1 : incidencia"]{
+        descripcionProblema = Puerto USB roto
+        fechaApertura = 2026-11-02
+        fechaCierre = NULL
+        estado = abierta
     }
-
-    mario --> alquiler6 : realiza
-    mario --> alquiler7 : realiza
-    mario --> alquiler8 : realiza
+    jacobo --> alquiler10 : realiza
+    dispositivo4 --> alquiler10 : es objeto de
+    alquiler10 --> devolucion1 : tiene
+    incidencia1 --> alquiler10 : ocurre en
+    dispositivo4 --> incidencia1 : tiene
 ```
 
 **Resultado esperado:** Error "Operación rechazada: se ha alcanzado el límite de 3 alquileres en el año natural 2026."
@@ -964,7 +978,6 @@ Triggers de `4.scripts_triggers.sql` frente a las reglas de negocio y las restri
 
 ### Fuentes consultadas
 
-- ITU y UNITAR (2024). *The Global E-waste Monitor 2024*. Unión Internacional de Telecomunicaciones e Instituto de las Naciones Unidas para Formación Profesional e Investigación. Datos utilizados en la Figura 1. https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-waste-Monitor-2024.aspx
 - Temario de la asignatura IISSI-1, Universidad de Sevilla: Tema 4 (Requisitos), Tema 5 (Introducción al modelo conceptual), Tema 7 (Normalización), Tema 8 (Transformación del modelo conceptual en modelo relacional), Temas 10 y 11 (SQL y SQL avanzado), Tema 12 (Transacciones) y Tema 13 (Pruebas).
 - Documentación oficial de MariaDB. https://mariadb.com/kb/en/documentation/
 

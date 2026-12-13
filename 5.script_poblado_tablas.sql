@@ -1,14 +1,14 @@
--- ALQUILERES VECA - IISSI-1 - Entregable 3
+-- ALQUILERES VECA - Entregable 3
 -- 5. Script de inserción de datos de prueba (MariaDB)
--- =====================================================================
+-- ============================================
 -- Todos los datos son válidos: cumplen las restricciones y las reglas de
--- negocio. Los casos que deben fallar se prueban aparte (6.script_pruebas.sql).
+-- negocio. Los casos que deben fallar se prueban aparte en 6.script_pruebas.sql.
 --
 -- Los alquileres se insertan en orden cronológico y los finalizados se
 -- insertan como activos y después se registra su devolución: así son los
 -- triggers los que los finalizan y actualizan los dispositivos, igual que
 -- ocurriría usando la aplicación.
--- =====================================================================
+
 SET NAMES utf8mb4;
 USE alquileresVeca;
 
@@ -76,9 +76,9 @@ INSERT INTO Dispositivos (dispositivoId, modeloDispositivoId, condicion) VALUES
 (8, 6, 'excelente'),   -- MacBook Air M2
 (9, 3, 'aceptable');   -- HP Pavilion 15 (nunca alquilado)
 
--- ---------------------------------------------------------------------
+-- ------------------------------
 -- ALQUILERES, DEVOLUCIONES E INCIDENCIAS (En orden cronológico)
--- ---------------------------------------------------------------------
+-- --------------
 
 -- Pablo: dos alquileres en 2025
 INSERT INTO Alquileres (alquilerId, clienteId, dispositivoId, fechaInicio, fechaPrevistaFin, precioAplicado, fechaPago)

@@ -551,11 +551,8 @@ Un cliente no podrá realizar más de tres alquileres de dispositivos durante un
 
 ### 5.1. Diagramas de clases UML
 
-<p align="center">
-  <img src="modelo_veca.jpeg" alt="Modelo conceptual de Alquileres VECA" width="1000">
-  <br>
-  <em>Figura 6. Diagrama de clases UML del modelo conceptual de Alquileres VECA.</em>
-</p>
+![Modelo conceptual de Alquileres VECA](foto_modelado.jpeg)
+*Diagrama de clases UML del modelo conceptual de Alquileres VECA.*
 
 ### 5.2. Escenarios de prueba
 

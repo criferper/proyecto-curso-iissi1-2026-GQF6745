@@ -7,6 +7,8 @@
 <p align="center"><strong>Plataforma de alquiler temporal de dispositivos electrónicos reacondicionados</strong><br>
 Introducción a la Ingeniería del Software y los Sistemas de Información I · Universidad de Sevilla · Curso 2026/27</p>
 
+
+
 ## Miembros del grupo L7-Grupo 7-Grupo 4 
 
 1. Cruz España, Victoria
@@ -48,20 +50,28 @@ Esta necesidad temporal de disponer de determinados dispositivos es habitualment
 <p align="center">
   <img src="veca_residuos.png" alt="Evolución de los residuos electrónicos en el mundo" width="800">
   <br>
+  <em>Figura 1. Evolución de los residuos electrónicos generados en el mundo. Fuente: ITU y UNITAR, The Global E-waste Monitor 2024 (gráfico de elaboración propia).</em>
+</p>
 
 
 Como respuesta a esta situación, proponemos una plataforma de alquiler temporal de aparatos electrónicos reacondicionados, ofreciendo una alternativa más económica, flexible y sostenible a la compra tradicional. Cada usuario podrá acceder al hardware que necesite, durante el periodo de tiempo necesario. De este modo, un mismo dispositivo será reutilizado por diferentes personas reduciendo su sustitución innecesaria.
 
+
 <p align="center">
   <img src="veca_fachada.png" alt="Fachada de la tienda de Alquileres VECA" width="800">
   <br>
+  <em>Figura 2. Tienda física de VECA, punto de recogida y devolución de los dispositivos (ilustración de elaboración propia).</em>
+</p>
 
 
 Los principales destinatarios de este servicio serán estudiantes de Formación Profesional, estudiantes universitarios y jóvenes que se encuentren en el principio de su etapa laboral y que tengan este problema. No obstante, la plataforma cubre otras muchas necesidades, como cuando falla tu ordenador y necesitas sustituirlo inmediatamente. El sistema también será utilizado por el personal de la empresa, los encargados del catálogo de equipos, su disponibilidad, tramitar los alquileres y devoluciones...
 
+
 <p align="center">
   <img src="veca_equipo.png" alt="Equipo de VECA trabajando" width="800">
   <br>
+  <em>Figura 3. Personal de VECA: almacén, revisión de equipos devueltos y gestión de alquileres (ilustración de elaboración propia).</em>
+</p>
 
 
 Con este proyecto ofrecemos una solución que proporcione accesibilidad, flexibilidad y sostenibilidad, dando la oportunidad a distintos usuarios de poder acceder a tecnologías sin tener que comprar nuevos equipos electrónicos. También buscamos aportar un modelo de consumo más responsable con la reutilización de estos dispositivos, dando lugar a una economía circular. De esta forma, la plataforma no solo quiere responder a la necesidad económica, sino también contribuir a disminuir el impacto ambiental asociado al mundo de la tecnología.
@@ -73,9 +83,12 @@ Con este proyecto ofrecemos una solución que proporcione accesibilidad, flexibi
 - Economía circular: modelo económico el cual apuesta por la reutilización, reparación y reacondicionamiento de los dispositivos para poder alargar su vida útil.
 - Vida útil: periodo en el cual un dispositivo puede seguir utilizándose.
 
+
 <p align="center">
   <img src="veca_ciclo.png" alt="Ciclo de reutilización de un dispositivo" width="800">
   <br>
+  <em>Figura 4. Ciclo de reutilización de un dispositivo en VECA (elaboración propia).</em>
+</p>
 
 
 ## 3. Visión general del sistema
@@ -147,7 +160,7 @@ ADMINISTRADOR DE LA PLATAFORMA: Empleado encargado de gestionar la información 
 <p align="center">
   <img src="veca_catalogo.png" alt="Prototipo de la pantalla del catálogo de dispositivos disponibles" width="800">
   <br>
-  <em> Prototipo de la pantalla de R.F.01: listado de dispositivos disponibles con filtros y opción de limpiarlos.</em>
+  <em>Figura 5. Prototipo de la pantalla de R.F.01: listado de dispositivos disponibles con filtros y opción de limpiarlos.</em>
 </p>
 
 ### R.F.02. Historial de alquileres de un dispositivo

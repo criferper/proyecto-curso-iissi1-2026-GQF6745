@@ -1,18 +1,9 @@
--- ALQUILERES VECA - IISSI-1 - Entregable 3
--- 2. Script de creación de funciones y procedimientos (MariaDB)
--- ====================================================
+
 SET NAMES utf8mb4;
 USE alquileresVeca;
 
 DELIMITER //
 
--- ======================================================
--- FUNCIONES
--- Devuelven un valor y NO modifican datos. Se usan en consultas,
--- procedimientos y triggers.
--- ==============================================================
-
--- Indica si un dispositivo tiene alguna incidencia abierta (R.N.04)
 CREATE OR REPLACE FUNCTION fTieneIncidenciaAbierta(pDispositivoId INT)
 RETURNS BOOLEAN
 BEGIN
@@ -22,12 +13,7 @@ BEGIN
     );
 END //
 
--- Calcula el estado que le corresponde a un dispositivo según sus datos:
---   baja            -> si ya estaba dado de baja (la baja es definitiva)
---   enMantenimiento -> si tiene alguna incidencia abierta
---   alquilado       -> si tiene un alquiler activo
---   disponible      -> en cualquier otro caso
--- La usan los triggers para mantener actualizado Dispositivos.estado.
+-- Calcula el estado que le corresponde a un dispositivo según sus datos
 CREATE OR REPLACE FUNCTION fCalcularEstadoDispositivo(pDispositivoId INT)
 RETURNS VARCHAR(20)
 BEGIN
@@ -58,18 +44,8 @@ BEGIN
             WHERE clienteId = pClienteId AND YEAR(fechaInicio) = pAnio);
 END //
 
--- =============================================================
--- PROCEDIMIENTOS
--- Se ejecutan con CALL y pueden modificar datos.
--- Todos siguen el mismo patrón: transacción + manejador de errores
--- (si algo falla, ROLLBACK y se relanza el error con RESIGNAL).
--- Las reglas de negocio las comprueban los triggers (script 4), por lo
--- que se cumplen tanto si se usan estos procedimientos como si se hace
--- un INSERT/UPDATE directo.
--- ============================================================
 
--- R.I.01 Alta de un usuario (cliente o administrador).
--- Inserta en Usuarios y en su subclase: o se hacen las dos inserciones o ninguna.
+-- R.I.01 Alta de un usuario
 CREATE OR REPLACE PROCEDURE pInsertarUsuario(
     pNombre VARCHAR(50), pApellidos VARCHAR(100), pEmail VARCHAR(100),
     pContraseña VARCHAR(255), pTelefono VARCHAR(15), pTipo VARCHAR(20))
@@ -135,7 +111,7 @@ BEGIN
     COMMIT;
 END //
 
--- R.F.08 Baja de un dispositivo: no se borra (se conserva su historial),
+-- R.F.08 Baja de un dispositivo: no se borra (conserva su historial),
 -- pasa a estado 'baja' y deja de aparecer como disponible.
 CREATE OR REPLACE PROCEDURE pBajaDispositivo(pDispositivoId INT)
 BEGIN
@@ -147,7 +123,6 @@ BEGIN
     END;
 
     START TRANSACTION;
-        -- FOR UPDATE bloquea la fila para que nadie la alquile mientras se da de baja
         SELECT estado INTO vEstado FROM Dispositivos
         WHERE dispositivoId = pDispositivoId FOR UPDATE;
 
@@ -185,6 +160,7 @@ BEGIN
     COMMIT;
 END //
 
+    
 -- R.F.09 Registro del pago de un alquiler
 CREATE OR REPLACE PROCEDURE pRegistrarPago(pAlquilerId INT, pFechaPago DATE)
 BEGIN
@@ -206,8 +182,6 @@ BEGIN
 END //
 
 -- R.F.10 Registro de una devolución.
--- El trigger tDevolucionFinalizaAlquiler finaliza el alquiler (estado y fechaFin)
--- y actualiza la condición y el estado del dispositivo.
 CREATE OR REPLACE PROCEDURE pRegistrarDevolucion(
     pAlquilerId INT, pFechaDevolucion DATE, pCondicion VARCHAR(20), pObservaciones TEXT)
 BEGIN
@@ -227,7 +201,6 @@ BEGIN
 END //
 
 -- R.F.11 Apertura de una incidencia.
--- pAlquilerId es opcional: NULL si la incidencia no ocurre durante un alquiler.
 CREATE OR REPLACE PROCEDURE pAbrirIncidencia(
     pDispositivoId INT, pAlquilerId INT, pDescripcion TEXT)
 BEGIN
@@ -244,8 +217,7 @@ BEGIN
     COMMIT;
 END //
 
--- R.F.11 Modificación de la descripción de una incidencia (solo si está abierta;
--- lo controla el trigger tIncidenciaUpdate)
+-- R.F.11 Modificación de la descripción de una incidencia
 CREATE OR REPLACE PROCEDURE pModificarIncidencia(pIncidenciaId INT, pDescripcion TEXT)
 BEGIN
     DECLARE EXIT HANDLER FOR SQLEXCEPTION

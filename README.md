@@ -58,7 +58,7 @@ Como respuesta a esta situación, proponemos una plataforma de alquiler temporal
 <p align="center">
   <img src="veca_fachada.png" alt="Fachada de la tienda de Alquileres VECA" width="800">
   <br>
-  <em>Figura 2. Tienda física de VECA, punto de recogida y devolución de los dispositivos (ilustración de elaboración propia).</em>
+  <em>Tienda física de VECA, punto de recogida y devolución de los dispositivos.</em>
 </p>
 
 
@@ -68,7 +68,7 @@ Los principales destinatarios de este servicio serán estudiantes de Formación 
 <p align="center">
   <img src="veca_equipo.png" alt="Equipo de VECA trabajando" width="800">
   <br>
-  <em>Figura 3. Personal de VECA: almacén, revisión de equipos devueltos y gestión de alquileres (ilustración de elaboración propia).</em>
+  <em>Personal de VECA: almacén, revisión de equipos devueltos y gestión de alquileres.</em>
 </p>
 
 
@@ -85,7 +85,7 @@ Con este proyecto ofrecemos una solución que proporcione accesibilidad, flexibi
 <p align="center">
   <img src="veca_ciclo.png" alt="Ciclo de reutilización de un dispositivo" width="800">
   <br>
-  <em>Figura 4. Ciclo de reutilización de un dispositivo en VECA (elaboración propia).</em>
+  <em>Ciclo de reutilización de un dispositivo en VECA.</em>
 </p>
 
 

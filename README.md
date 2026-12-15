@@ -974,8 +974,8 @@ Triggers de `4.scripts_triggers.sql` frente a las reglas de negocio y las restri
 
 ### Fuentes consultadas
 
-- ITU y UNITAR (2024). *The Global E-waste Monitor 2024*. Unión Internacional de Telecomunicaciones y Instituto de las Naciones Unidas para Formación e Investigación (UNITAR). https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-waste-Monitor-2024.aspx
-- ITU y UNITAR (2024, 20 de marzo). *Global E-waste Monitor 2024: Electronic waste rising five times faster than documented e-waste recycling* [nota de prensa]. https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx
+- ITU y UNITAR (2024). *The Global E-waste Monitor 2024*. https://www.itu.int/en/ITU-D/Environment/Pages/Publications/The-Global-E-waste-Monitor-2024.aspx
+- ITU y UNITAR (2024). https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx
 - Temario de la asignatura IISSI-1, Universidad de Sevilla: Tema 4 (Requisitos), Tema 5 (Introducción al modelo conceptual), Tema 7 (Normalización), Tema 8 (Transformación del modelo conceptual en modelo relacional), Temas 10 y 11 (SQL y SQL avanzado), Tema 12 (Transacciones) y Tema 13 (Pruebas).
 - Documentación oficial de MariaDB. https://mariadb.com/kb/en/documentation/
 

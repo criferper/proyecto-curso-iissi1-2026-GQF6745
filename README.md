@@ -984,7 +984,6 @@ Triggers de `4.scripts_triggers.sql` frente a las reglas de negocio y las restri
 Todo el contenido de este proyecto ha sido elaborado por los miembros del grupo. **Alquileres VECA es una empresa ficticia creada por nosotras para este proyecto**: su nombre, su idea de negocio, sus usuarios y sus datos son inventados. En concreto, son de elaboración propia:
 
 - **La idea de negocio y el análisis del problema** (apartado 1): plataforma de alquiler temporal de dispositivos electrónicos reacondicionados.
-- **El nombre y la imagen de la empresa**: el logotipo de VECA y todas las ilustraciones del documento (Figuras 2, 3, 4 y 5).
 - **El gráfico de la Figura 1**, diseñado por nosotras a partir de los datos del *Global E-waste Monitor 2024*.
 - **El glosario de términos** (apartado 2).
 - **El catálogo de requisitos** (apartados 3 y 4): requisitos generales, usuarios, requisitos funcionales, requisitos de información, reglas de negocio, requisitos no funcionales, pruebas de aceptación y mapa de historias de usuario.

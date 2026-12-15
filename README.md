@@ -48,7 +48,7 @@ Esta necesidad temporal de disponer de determinados dispositivos es habitualment
 <p align="center">
   <img src="veca_residuos.png" alt="Evolución de los residuos electrónicos en el mundo" width="800">
   <br>
-  <em>Evolución de los residuos electrónicos generados en el mundo. Fuente: ITU y UNITAR, The Global E-waste Monitor 2024 (gráfico de elaboración propia).</em>
+  <em>Evolución de los residuos electrónicos generados en el mundo. ITU y UNITAR, The Global E-waste Monitor 2024.</em>
 </p>
 
 
